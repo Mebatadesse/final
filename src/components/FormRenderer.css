@@ -1,0 +1,5478 @@
+/* Container - Global */
+.insa-document-body {
+  width: 1100px;
+  margin: 0 auto;
+}
+
+.insa-section-header {
+  padding: 20px 20px 10px 20px;
+  font-weight: 900;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.insa-instruction-row {
+  padding: 5px 20px;
+  font-size: 15px;
+}
+
+/* Form 01 Markers */
+.insa-marker-row {
+  display: flex;
+  gap: 80px;
+  padding: 20px;
+}
+
+.insa-marker-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.insa-checkbox-box {
+  width: 60px;
+  height: 30px;
+  border: 1.5px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form 02 Inline Sentence */
+.insa-instruction-inline {
+  padding: 20px 0 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.insa-inline-input {
+  border: none !important;
+  border-bottom: 1px solid black !important;
+  width: 200px;
+  text-align: center;
+}
+
+/* Dynamic Table (Form 02) */
+.insa-dynamic-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+
+.insa-dynamic-table th {
+  border: 1px solid black;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.insa-dynamic-table td {
+  border: 1px solid black;
+  padding: 10px 15px;
+}
+
+.col-title { width: 65%; }
+.col-no { width: 30%; }
+.col-del { width: 5%; }
+
+.insa-add-button {
+  width: 100%;
+  padding: 12px;
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 10px 0 30px 0;
+  color: #495057;
+}
+
+.insa-delete-btn { color: #dc3545; cursor: pointer; text-align: center; font-size: 18px; }
+
+/* Form 04 Schedule Table */
+.insa-schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+}
+
+.insa-schedule-table th, .insa-schedule-table td {
+  border: 1px solid #000;
+  padding: 10px;
+}
+
+.insa-header-amharic { font-size: 16px; }
+.insa-header-english { font-size: 14px; font-weight: 900; }
+
+.insa-row-static {
+  background-color: #fcfcfc;
+  text-align: center;
+  font-weight: bold;
+}
+
+.insa-col-schedule-time { width: 20%; text-align: center; }
+.insa-day-header { font-weight: bold; margin-bottom: 5px; }
+
+/* Form 05 Log Table */
+.insa-log-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #2c3e50;
+}
+
+.insa-log-table th {
+  background-color: #f8f9fa;
+  border: 1px solid #000;
+  padding: 10px 5px;
+  text-align: center;
+}
+
+.insa-log-table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+}
+
+.insa-log-table input[type="date"] {
+  font-size: 12px;
+}
+
+/* --- NEW: Form 06 Records Table --- */
+.insa-records-table-wrapper {
+  margin-top: 10px;
+}
+
+.insa-records-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid black;
+}
+
+.insa-records-table th {
+  border: 1px solid black;
+  padding: 8px 4px;
+  background-color: #fff;
+  font-size: 12px;
+  text-align: center;
+  font-weight: bold;
+  vertical-align: middle;
+  height: 50px;
+}
+
+.insa-records-table td {
+  border: 1px solid black;
+  height: 40px;
+}
+
+.insa-records-table input {
+  text-align: center;
+}
+
+/* Controls for Form 06/07 Update Rows (Add/Remove) */
+.insa-table-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 0 30px 0;
+}
+
+.insa-mini-btn {
+  width: 32px;
+  height: 32px;
+  background: #f0f0f0;
+  border: 1px solid #000;
+  color: black;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insa-mini-btn:hover {
+  background: #e0e0e0;
+}
+
+.insa-control-label {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* --- Form 07 Authorization Table Styles --- */
+.insa-auth-table-wrapper {
+  margin-top: 20px;
+}
+
+.insa-auth-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 3px solid black;
+}
+
+.insa-auth-table th {
+  border: 1px solid black;
+  padding: 12px 5px;
+  background-color: #fff;
+  font-size: 14px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.insa-auth-table td {
+  border: 1px solid black;
+  height: 45px;
+}
+
+.auth-sn {
+  width: 50px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.auth-col-1 { width: 25%; }
+.auth-col-2 { width: 25%; }
+.auth-col-3 { width: 25%; }
+.auth-col-4 { width: 20%; }
+
+.insa-auth-table input {
+  width: 100%;
+  height: 100%;
+  padding: 0 10px;
+  text-align: left;
+}
+
+.insa-table-cell textarea {
+  border: 1px solid #ddd !important;
+  margin-top: 5px;
+  padding: 8px;
+}
+
+/* --- Form 08: Closed File Specific --- */
+.insa-closed-file-container {
+  padding: 40px;
+  text-align: center;
+  border: 1px solid black;
+  min-height: 800px;
+}
+
+.insa-closed-main-title {
+  font-size: 58px;
+  font-weight: bold;
+  font-family: 'Nyala', 'Ethiopia Jiret', sans-serif;
+  margin-bottom: 5px;
+}
+
+.insa-closed-sub-title {
+  font-size: 38px;
+  font-style: italic;
+  font-family: 'Times New Roman', serif;
+  margin-bottom: 40px;
+}
+
+.insa-closed-file-no-box {
+  margin: 30px auto;
+  width: 300px;
+}
+
+.insa-closed-file-no-box label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.insa-dotted-input-centered {
+  text-align: center;
+  border-bottom: 2px dotted black !important;
+  font-size: 18px;
+}
+
+.insa-closed-warning {
+  margin: 40px 0;
+}
+
+.insa-warn-am {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.insa-warn-en {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.insa-closed-field-row {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.insa-closed-field-label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.insa-dotted-input {
+  border-bottom: 1px dotted black !important;
+}
+
+.insa-dotted-textarea {
+  border: none !important;
+  background-image: linear-gradient(to bottom, transparent 95%, #000 95%);
+  background-size: 100% 2em;
+  line-height: 2em;
+  width: 100%;
+}
+
+.insa-closed-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  gap: 50px;
+}
+
+.insa-footer-sig-block {
+  flex: 1;
+  text-align: left;
+}
+
+.insa-line-input-footer {
+  border-bottom: 1px solid black !important;
+  margin-top: 10px;
+}
+
+/* --- Form 10: Incoming Register Styles --- */
+.insa-incoming-wrapper {
+  margin: 20px 0;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.insa-incoming-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid black;
+  table-layout: fixed;
+}
+
+.insa-incoming-table th {
+  border: 1px solid black;
+  padding: 8px 4px;
+  background-color: #fcfcfc;
+  vertical-align: top;
+  height: 80px;
+}
+
+.insa-th-am {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.insa-th-en {
+  font-size: 11px;
+  font-weight: 900;
+  color: #333;
+}
+
+.insa-incoming-table td {
+  border: 1px solid black;
+  height: 45px;
+  padding: 2px;
+}
+
+.insa-incoming-table input, 
+.insa-incoming-table textarea {
+  width: 100%;
+  height: 100%;
+  border: none !important;
+  font-size: 12px;
+  text-align: center;
+}
+
+.insa-incoming-table textarea {
+  resize: none;
+  text-align: left;
+  padding: 4px;
+}
+
+.insa-incoming-table th:nth-child(1) { width: 80px; }
+.insa-incoming-table th:nth-child(2) { width: 90px; }
+.insa-incoming-table th:nth-child(3) { width: 220px; }
+.insa-incoming-table th:nth-child(6) { width: 120px; }
+
+/* --- Form 12: Approved Document Register Styling --- */
+.insa-doc-register-wrapper {
+  margin-top: 20px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.insa-doc-register-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background-color: #fff;
+}
+
+.insa-doc-register-table th {
+  background-color: #f8f9fa;
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 12px 8px;
+  border: 1px solid #000;
+  text-align: center;
+}
+
+.insa-doc-register-table td {
+  border: 1px solid #000;
+  padding: 0;
+  height: 35px;
+}
+
+.insa-doc-register-table input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  padding: 5px 8px;
+  font-size: 13px;
+  box-sizing: border-box;
+  background-color: transparent;
+  outline: none;
+}
+
+.insa-doc-register-table th:nth-child(1), 
+.insa-doc-register-table td:nth-child(1) { width: 60px; }
+
+.insa-doc-register-table th:nth-child(2), 
+.insa-doc-register-table td:nth-child(2) { width: 25%; }
+
+/* --- Form 15: Corrective Action Planner --- */
+.insa-planner-wrapper {
+  margin-top: 20px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.insa-planner-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.insa-planner-table th {
+  background-color: #f2f2f2;
+  color: #333;
+  font-weight: bold;
+  font-size: 11px;
+  padding: 8px 4px;
+  border: 1px solid #000;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.insa-planner-table td {
+  border: 1px solid #000;
+  padding: 0;
+  vertical-align: top;
+}
+
+.insa-col-check {
+  width: 50px;
+  text-align: center;
+  vertical-align: middle !important;
+}
+
+.insa-planner-table input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.insa-planner-table textarea {
+  background-color: white;
+  width: 100%;
+  border: none;
+  padding: 8px;
+  font-size: 13px;
+  resize: vertical;
+  min-height: 50px;
+  display: block;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.insa-planner-table input[type="text"],
+.insa-planner-table input[type="date"] {
+  width: 100%;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: transparent;
+}
+
+.insa-planner-table input:focus, 
+.insa-planner-table textarea:focus {
+  outline: none;
+}
+
+/* --- Form 16: Annual Planning Register --- */
+.insa-annual-plan-wrapper {
+  margin-top: 20px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.insa-annual-plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background-color: #fff;
+}
+
+.insa-annual-plan-table th, 
+.insa-annual-plan-table td {
+  border: 1px solid #000;
+  padding: 4px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.insa-plan-corner-header {
+  background-color: #f2f2f2;
+  width: 180px;
+}
+
+.insa-plan-year-header {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  font-size: 13px;
+  text-align: left !important;
+  padding-left: 15px !important;
+}
+
+.insa-plan-year-input {
+  border: none;
+  border-bottom: 1px dotted #000;
+  background: transparent;
+  width: 100px;
+  font-weight: bold;
+  outline: none;
+}
+
+.insa-month-col {
+  width: 45px;
+  background-color: #f9f9f9;
+}
+
+.insa-sn-cell {
+  width: 35px;
+  background-color: #f2f2f2;
+}
+
+.insa-annual-plan-table input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: center;
+  font-size: 12px;
+  outline: none;
+}
+
+.insa-annual-plan-table td:nth-child(2) input {
+  text-align: left;
+  padding-left: 5px;
+}
+
+/* --- NCR Form 19 Styles --- */
+
+.insa-ncr-header-container {
+  display: flex;
+  border: 1.5px solid #000;
+  min-height: 100px;
+  background: #fff;
+}
+
+.insa-ncr-left {
+  flex: 1;
+  border-right: 1.5px solid #000;
+  padding: 10px;
+}
+
+.insa-ncr-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-ncr-right-top {
+  flex: 1;
+  border-bottom: 1.5px solid #000;
+  padding: 10px;
+}
+
+.insa-ncr-right-bottom {
+  flex: 1;
+  padding: 10px;
+}
+
+.insa-ncr-input {
+  width: 100%;
+  border: none !important;
+  margin-top: 5px;
+  outline: none;
+}
+
+/* Auditor Table */
+.insa-ncr-auditor-wrapper {
+  margin-top: 15px;
+  border: 1.5px solid #000;
+}
+
+.insa-ncr-auditor-label-bar {
+  background: #f0f0f0;
+  padding: 5px 10px;
+  font-weight: bold;
+  border-bottom: 1.5px solid #000;
+}
+
+.insa-ncr-auditor-grid {
+  display: flex;
+}
+
+.insa-auditor-table-main {
+  flex: 2;
+  border-collapse: collapse;
+}
+
+.insa-auditor-table-main th, 
+.insa-auditor-table-main td {
+  border-right: 1.5px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 5px;
+}
+
+.insa-auditor-table-main tr:last-child td {
+  border-bottom: none;
+}
+
+.insa-auditor-table-main input {
+  width: 100%;
+  border: none;
+  outline: none;
+}
+
+.insa-ncr-date-sidebox {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.insa-ncr-date-sidebox label {
+  font-size: 0.75rem;
+  margin-bottom: 5px;
+}
+
+/* Corrective Actions */
+.insa-ncr-actions-container {
+  margin-top: 20px;
+}
+
+.insa-actions-header {
+  font-weight: bold;
+  padding: 10px;
+  border: 1.5px solid #000;
+  border-bottom: none;
+  background: #f9f9f9;
+}
+
+.insa-ncr-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.insa-ncr-table th, .insa-ncr-table td {
+  border: 1.5px solid #000;
+  padding: 0; /* Let input fill cell */
+}
+
+.insa-ncr-table th {
+  padding: 8px;
+  background: #f0f0f0;
+}
+
+.insa-ncr-table td input {
+  width: 100%;
+  height: 40px;
+  border: none;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.insa-no-print {
+  @media print {
+    display: none !important;
+  }
+}
+/* Vertical Date Sidebox for Form 19 */
+.insa-ncr-date-sidebox {
+  flex: 1; /* Takes up the remaining space next to the auditor table */
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers content vertically */
+  align-items: center;     /* Centers content horizontally */
+  text-align: center;
+  border-left: 1.5px solid #000; /* Separates it from the signature column */
+}
+
+.insa-ncr-date-sidebox label {
+  font-size: 0.90rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.insa-ncr-date-sidebox input[type="date"] {
+  width: 90%;
+  border: none;
+  border-bottom: 1px solid #000; /* Matching the underline style in the image */
+  padding: 5px;
+  background: transparent;
+  text-align: center;
+}
+/* Form 20: Root Cause Analysis Styles */
+.insa-form20-container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+  margin-bottom: 30px;
+}
+
+.insa-form20-grey-strip {
+  width: 100%;
+  background-color: #f2f2f2;
+  font-weight: bold;
+  font-size: 14pt;
+  padding: 10px 20px;
+  margin: 20px 0;
+  box-sizing: border-box;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.insa-form20-instruction {
+  padding: 20px 60px;
+  font-size: 14pt;
+  line-height: 1.6;
+}
+
+.insa-form20-ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.insa-form20-ul {
+  margin: 10px 0;
+  padding-left: 40px;
+}
+
+.insa-form20-main-area {
+  padding: 0 60px;
+}
+
+.insa-form20-row {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.insa-form20-bold {
+  font-weight: bold;
+  font-size: 13pt;
+  white-space: nowrap;
+  margin-right: 10px;
+}
+
+.insa-form20-label {
+  font-size: 13pt;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+/* Dashed line container for Why inputs */
+.insa-form20-dash-line-container {
+  flex: 1;
+  position: relative;
+  margin: 0 10px;
+}
+
+/* Dashed input for Why questions */
+.insa-form20-dash-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1.5px dashed #666;
+  background: transparent;
+  padding: 5px 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  outline: none;
+  color: #000;
+}
+
+/* Solid line container for Because inputs */
+.insa-form20-line-container {
+  flex: 1;
+  position: relative;
+  margin: 0 10px;
+}
+
+/* Solid input for Because answers */
+.insa-form20-underline-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1.5px solid #000;
+  background: transparent;
+  padding: 5px 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  outline: none;
+  color: #000;
+}
+
+.insa-form20-input-large {
+  flex: 1;
+  border: none;
+  border-bottom: 1.5px solid black;
+  margin: 0 10px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  outline: none;
+  background-color: transparent;
+  resize: none;
+}
+
+.insa-form20-two-line {
+  min-height: 2.8em;
+  line-height: 1.4;
+  background-image: linear-gradient(transparent, transparent 1.35em, black 1.35em, black 1.40em);
+  background-size: 100% 1.4em;
+}
+
+.insa-form20-indent {
+  padding-left: 60px;
+  align-items: flex-start !important;
+}
+
+.insa-form20-why-set {
+  margin-bottom: 30px;
+}
+
+.insa-form20-example {
+  padding: 20px 60px;
+  font-size: 13pt;
+  line-height: 1.4;
+}
+
+.insa-form20-example p {
+  margin-bottom: 8px;
+}
+
+.insa-form20-example-indent {
+  padding-left: 40px;
+  margin-bottom: 10px;
+}
+
+.insa-form20-question-mark {
+  font-weight: bold;
+  font-size: 16px;
+  margin-left: 5px;
+}
+
+.insa-form20-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0 60px;
+}
+
+.insa-form20-btn {
+  padding: 8px 20px;
+  font-size: 12pt;
+  border: 1px solid #ccc;
+  background-color: black;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.insa-form20-btn:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.insa-form20-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.insa-form20-prev {
+  margin-right: auto;
+}
+
+.insa-form20-next {
+  margin-left: auto;
+}
+
+.insa-form20-page-info {
+  font-size: 12pt;
+  color: #666;
+}
+
+@media print {
+  .insa-form20-nav {
+    display: none;
+  }
+  
+  .insa-form20-dash-input {
+    border-bottom: 1.5px dashed #666 !important;
+  }
+}
+/* --- Form 21 (NC Clearance Log) Professional Styles --- */
+
+.insa-f21-container {
+  width: 100%;
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.insa-f21-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #000;
+  background-color: #fff;
+}
+
+.insa-f21-table th, 
+.insa-f21-table td {
+  border: 1px solid #000;
+  padding: 4px;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.insa-f21-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.insa-f21-grouped-header {
+  background-color: #e8e8e8 !important;
+}
+
+.insa-f21-sub-header {
+  font-size: 0.7rem;
+}
+
+/* Row Action Styling */
+.insa-remove-row-btn {
+  background: #735353;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+/* Control Bar Styling */
+.insa-table-controls {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.insa-add-row-btn {
+  background-color: grey;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+/* Input/Textarea alignment within cells */
+.insa-f21-table input, 
+.insa-f21-table textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 2px;
+}
+
+.insa-f21-table textarea {
+  min-height: 50px;
+  resize: vertical;
+}
+
+@media print {
+  .insa-no-print {
+    display: none !important;
+  }
+  .insa-f21-table {
+    border-width: 1.5pt;
+  }
+}
+
+/* FORM21 css code */
+.f22-wrapper {
+  padding: 60px;
+  background: white;
+  font-family: 'Nyala', 'VisualGeez', serif;
+  color: black;
+  line-height: 2.5;
+  min-height: 800px;
+}
+
+.f22-header-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 50px;
+}
+
+.f22-recipient-row {
+  margin-bottom: 50px;
+  font-size: 1.15em;
+}
+
+.f22-main-title {
+  text-align: center;
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 1.4em;
+  margin-bottom: 60px;
+  text-underline-offset: 8px;
+}
+
+.f22-content-body {
+  text-align: justify;
+  font-size: 1.2em;
+}
+
+.f22-block-line {
+  margin-top: 10px;
+}
+
+.f22-closing-statement {
+  margin-top: 30px;
+}
+
+/* THE VISIBLE BLANK LINE */
+.f22-underline {
+  border: none !important;
+  border-bottom: 1.5px solid black !important;
+  background: transparent !important;
+  outline: none;
+  padding: 0 5px;
+  margin: 0 5px;
+  display: inline-block;
+  vertical-align: baseline;
+  text-align: center;
+  font-family: inherit;
+  min-height: 20px;
+}
+
+/* FOOTER LOGIC: LINE ABOVE TEXT */
+.f22-footer-container {
+  margin-top: 120px;
+  float: right;
+  width: 320px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.f22-sig-line {
+  width: 100%;
+  border-top: 2px solid black !important; /* This is the visible signature line */
+  margin-bottom: 10px;
+}
+
+.f22-footer-text {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* Print handling */
+@media print {
+  .f22-sig-line {
+      border-top: 2pt solid black !important;
+  }
+}
+
+
+/* FORM23 css code */
+
+.insa-complaint-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.insa-complaint-table th, .insa-complaint-table td {
+  border: 1px solid black;
+  padding: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.insa-add-button-centered {
+  background-color: #3e7d3e; /* Dark green from screenshot */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 15px;
+  cursor: pointer;
+  margin: 10px auto;
+  display: block;
+  font-size: 20px;
+}
+
+.insa-delete-btn {
+  color: #ff0000;
+  cursor: pointer;
+  font-weight: bold;
+  background: #fff5f5;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  border: 1px solid #ffcccc;
+}
+
+/* FORM24 css code*/
+.insa-complaint-form-row {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-row-label-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.insa-row-num {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.insa-row-labels {
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-label-am { font-weight: bold; font-family: 'Nyala', sans-serif; }
+.insa-label-en { font-size: 0.9rem; color: #444; }
+
+/* THE VISIBLE LINE CONTAINER */
+.insa-visible-line-wrapper {
+  width: 100%;
+  border-bottom: 1.5px solid black;
+  margin-top: 5px;
+  min-height: 30px;
+  display: flex;
+}
+
+.f24-inline-line {
+  margin-top: 0;
+  min-height: 25px;
+}
+
+.insa-dotted-input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  padding: 5px 0;
+  outline: none;
+  font-size: 1rem;
+  font-family: 'Nyala', sans-serif;
+}
+
+.insa-address-grid {
+  display: flex;
+  gap: 20px;
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.insa-address-field { 
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-address-labels {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.insa-address-sublabel-en {
+  font-size: 0.8rem;
+  color: #555;
+  padding-left: 5px;
+  margin-top: 2px;
+}
+
+@media print {
+  .insa-visible-line-wrapper {
+    border-bottom: 1pt solid black !important;
+  }
+}
+
+/* Form25 css code */
+/* Table Layout */
+.insa-handling-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  table-layout: auto;
+}
+
+.insa-handling-table th {
+  background-color: #f2f2f2;
+  font-size: 0.75rem;
+  border: 1px solid #000;
+  padding: 6px;
+  text-align: center;
+  font-family: 'Nyala', sans-serif;
+}
+
+.insa-handling-table td {
+  border: 1px solid #000;
+  padding: 0;
+}
+
+.insa-handling-table input, 
+.insa-handling-table textarea {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  padding: 8px;
+  font-size: 0.85rem;
+  background: transparent;
+  font-family: 'Nyala', sans-serif;
+}
+
+/* Footer Verification Section */
+.insa-footer-verification {
+  margin-top: 50px;
+  width: 400px; /* Specific width for the signature area */
+}
+
+.insa-footer-field {
+  flex-direction: column;
+  margin-bottom: 50px;
+}
+
+.insa-footer-label {
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  font-family: 'Nyala', sans-serif;
+}
+
+/* THE VISIBLE BLANK LINE */
+.insa-footer-line-wrapper {
+  border-bottom: 1.5px solid black; /* Solid visible line */
+  width: 100%;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.insa-clean-input-footer {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  font-size: 1rem;
+  padding: 0 5px;
+  height: 100%;
+}
+
+/* Print Handling */
+@media print {
+  .insa-handling-table th {
+    background-color: #f2f2f2 !important;
+  }
+  .insa-footer-line-wrapper {
+    border-bottom: 1pt solid black !important;
+  }
+}
+
+/* Form26 css code */
+
+/* Meta & Time Row Layout */
+.insa-meeting-meta-container { margin-bottom: 25px; }
+.insa-meta-field { margin-bottom: 20px; }
+
+.insa-meta-labels {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.insa-meta-labels .am {
+  font-weight: bold;
+  font-family: 'Nyala', sans-serif;
+  white-space: nowrap;
+}
+
+/* THE VISIBLE SOLID LINE */
+.insa-visible-line-wrapper {
+  border-bottom: 1.5px solid black;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.insa-meta-input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0 5px;
+}
+
+.insa-meta-sublabel-en {
+  font-size: 0.85rem;
+  color: #444;
+  margin-top: 3px;
+  padding-left: 2px;
+}
+
+.insa-meeting-time-container {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 30px;
+}
+
+.insa-time-block {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Table Structure Enhancements */
+.insa-participants-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+.insa-participants-table th, 
+.insa-participants-table td {
+  border: 1px solid #000;
+  padding: 8px 5px;
+  font-family: 'Nyala', sans-serif;
+}
+
+.insa-participants-table th {
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.insa-participants-table .am { font-weight: bold; font-size: 0.95rem; }
+.insa-participants-table .en { font-size: 0.9rem; font-style: 'Nyala', sans-serif; color: #333; }
+
+.insa-participants-table input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Printing logic */
+@media print {
+  .insa-visible-line-wrapper {
+    border-bottom: 1pt solid black !important;
+  }
+  .insa-participants-table th {
+    background-color: #f5f5f5 !important;
+  }
+}
+
+/* Form27 css code */
+.insa-issuance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  table-layout: fixed; /* Ensures headers don't wrap awkwardly */
+}
+
+.insa-issuance-table th, 
+.insa-issuance-table td {
+  border: 1px solid #000;
+  padding: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+  overflow: hidden;
+}
+
+.insa-issuance-table th {
+  background-color: #ffffff;
+  font-weight: bold;
+}
+
+.insa-issuance-table input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  text-align: inherit;
+  font-size: 0.85rem;
+}
+
+/* Specific Column Widths */
+.insa-col-sn { width: 40px; }
+.insa-col-documenttitle { width: 20%; }
+.insa-col-docno { width: 100px; }
+.insa-col-copyno { width: 70px; }
+.insa-col-issueddate, .insa-col-returneddate { width: 110px; }
+.insa-col-sign { width: 80px; }
+
+/* APPROVED Watermark Simulation for CSS */
+.insa-issuance-log-wrapper {
+  position: relative;
+}
+
+/* If you want the "APPROVED" diagonal text shown in the screenshot */
+.insa-issuance-log-wrapper::after {
+  content: "APPROVED";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  font-size: 5rem;
+  color: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Form28 css code */
+/* Container for the spine visualizer */
+.insa-spine-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  background-color: #f9f9f9;
+}
+
+/* The physical vertical spine box */
+.insa-spine-visual-container {
+  width: 160px;
+  border: 4px solid #000;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Individual segment blocks */
+.insa-spine-box {
+  border-bottom: 2px solid #000;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.insa-spine-content-area {
+  width: 100%;
+  text-align: center;
+}
+
+.insa-spine-main-input {
+  width: 90%;
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  text-align: center;
+  outline: none;
+  text-transform: uppercase;
+}
+
+/* Side instructions */
+.insa-spine-explanation {
+  position: absolute;
+  left: 170px;
+  display: flex;
+  align-items: center;
+  width: 280px;
+}
+
+.insa-spine-dashed-arrow {
+  color: #888;
+  font-family: monospace;
+  margin-right: 8px;
+  font-size: 1.2rem;
+}
+
+.insa-spine-instruction-box {
+  border: 2px dashed #888;
+  padding: 8px;
+  background: #fff;
+}
+
+.insa-instruction-title { font-weight: bold; font-size: 0.9rem; }
+.insa-instruction-subtitle { font-style: italic; font-size: 0.8rem; margin: 2px 0; }
+.insa-instruction-meta { font-size: 0.7rem; color: #555; }
+
+.insa-spine-finger-hole {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  margin: 25px auto;
+}
+
+/* Print handling: Hide instructions and dotted lines when printing actual label */
+@media print {
+  .insa-spine-explanation { display: none; }
+  .insa-spine-wrapper { padding: 0; background: none; }
+  .insa-spine-visual-container { border-width: 2px; }
+}
+
+/* From29 css code */
+.insa-f29-instruction-box {
+  border: 2px solid #000;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.insa-f29-instruction-text {
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.insa-f29-bold-header {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin: 25px 0 10px 0;
+  text-decoration: underline;
+}
+
+.insa-f29-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.insa-f29-table th, .insa-f29-table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+}
+
+.insa-f29-table input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+.insa-f29-footer {
+  display: flex;
+  border: 1px solid #000;
+  margin-top: 30px;
+}
+
+.insa-f29-footer-cell {
+  flex: 1;
+  border-right: 1px solid #000;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.insa-f29-footer-cell:last-child {
+  border-right: none;
+}
+
+.insa-f29-footer-cell input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+/* Formm30 css code */
+.insa-f30-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+}
+
+.insa-f30-table th, .insa-f30-table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.insa-f30-justification {
+  border: 1px solid #000;
+  border-top: 1px solid #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-f30-justification-label {
+  padding: 8px;
+  font-weight: bold;
+}
+
+.insa-f30-justification textarea {
+  border: none;
+  width: 100%;
+  padding: 10px;
+  resize: vertical;
+  outline: none;
+}
+
+.insa-f30-footer-grid {
+  display: flex;
+  border: 1px solid #000;
+  border-top: none;
+}
+
+.insa-f30-footer-title {
+  width: 120px;
+  padding: 10px;
+  font-weight: bold;
+  border-right: 1px solid #000;
+}
+
+.insa-f30-footer-inputs {
+  flex: 1;
+  display: flex;
+}
+
+.insa-footer-column-main { flex: 2; display: flex; flex-direction: column; }
+.insa-footer-column { flex: 1; border-left: 1px solid #000; padding: 5px; display: flex; flex-direction: column; }
+
+.insa-footer-input-row {
+  display: flex;
+  border-bottom: 1px solid #000;
+  padding: 5px;
+  flex: 1;
+}
+
+.insa-footer-input-row:last-child { border-bottom: none; }
+
+.insa-footer-input-row input, .insa-footer-column input {
+  flex: 1;
+  border: none;
+  margin-left: 5px;
+  outline: none;
+}
+
+/* Form31 css code */
+.insa-f31-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #000;
+  margin-top: 10px;
+}
+
+.insa-f31-table th, .insa-f31-table td {
+  border: 1px solid #000;
+  padding: 0;
+}
+
+.insa-f31-table th {
+  padding: 10px;
+  background-color: #f8f9fa;
+  font-size: 0.9rem;
+}
+
+.insa-f31-table textarea {
+  width: 100%;
+  border: none;
+  padding: 8px;
+  display: block;
+  resize: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+}
+
+/* Form32 CSS */
+
+.f32-centered-header-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.f32-header-flex-wrapper {
+  display: flex;
+  align-items: flex-end; /* Aligns the bottom of the text with the line */
+  gap: 8px;
+}
+
+/* The visible short blank line */
+.f32-short-blank-line {
+  width: 150px; /* Adjust this value to make the line shorter or longer */
+  border-bottom: 1.5px solid black;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f32-header-text {
+  font-family: 'Nyala', sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* The input inside the blank line */
+.f32-inline-input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  text-align: center;
+  font-family: 'Nyala', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 0;
+}
+
+@media print {
+  .f32-short-blank-line {
+    border-bottom: 1.5pt solid black !important;
+  }
+}
+.insa-f32-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1.5px solid #000;
+  margin-top: 0; /* Changed from 10px to 0 to remove gap from header */
+}
+
+.insa-f32-table th {
+  border: 1px solid #000;
+  padding: 8px 5px; /* Slightly reduced padding */
+  background-color: #fff;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.insa-f32-table td {
+  border: 1px solid #000;
+  vertical-align: middle; /* Changed to middle for a cleaner look */
+  padding: 0; /* Ensures textarea fills the cell exactly */
+}
+
+.insa-f32-textarea {
+  width: 100%;
+  border: none;
+  padding: 6px 8px;
+  display: block;
+  resize: none; /* Prevents manual resizing from breaking the layout */
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  min-height: 30px; /* Reduced from 40px to save vertical space */
+}
+
+/* Specific column widths */
+.insa-f32-table th:nth-child(1) { width: 45px; } 
+.insa-f32-table th:nth-child(2) { width: 140px; } 
+.insa-f32-table th:nth-child(4) { width: 140px; } 
+.insa-f32-table th:nth-child(5) { width: 140px; }
+
+/* From33 css code */
+.insa-f33-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+  table-layout: fixed; /* Ensures even distribution of columns */
+}
+
+.insa-f33-table th {
+  border: 1px solid #000;
+  padding: 8px 4px;
+  background-color: #fcfcfc;
+  font-size: 0.8rem; /* Smaller font for 8-column density */
+  text-align: center;
+  word-wrap: break-word;
+}
+
+.insa-f33-table td {
+  border: 1px solid #000;
+}
+
+.insa-f33-input {
+  width: 100%;
+  border: none;
+  padding: 6px;
+  display: block;
+  resize: vertical;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 0.85rem;
+  min-height: 35px;
+}
+
+@media print {
+  .insa-f33-table { font-size: 0.75rem; }
+}
+
+/* From34 css code */
+.insa-f34-container { margin-top: 20px; }
+.insa-f34-part-title { font-weight: bold; font-size: 1.1rem; margin-bottom: 8px; text-transform: uppercase; }
+.insa-f34-table { width: 100%; border-collapse: collapse; border: 1px solid #000; table-layout: fixed; }
+.insa-f34-table td { border: 1px solid #000; padding: 0; }
+
+/* Left Labels: Middle aligned to match images */
+.insa-f34-label-cell { width: 30%; font-weight: bold; padding: 12px; vertical-align: middle !important; background: #fff; }
+
+/* Matrix Styling */
+.insa-f34-matrix-grid { display: flex; width: 100%; height: 100%; }
+.insa-matrix-item { flex: 1; display: flex; flex-direction: column; border-right: 1px solid #000; }
+.insa-matrix-item:last-child { border-right: none; }
+.insa-matrix-header { padding: 6px; border-bottom: 1px solid #000; font-weight: bold; font-size: 0.9rem; text-align: left; padding-left: 10px; }
+.insa-matrix-input { border: none; padding: 12px; outline: none; background: transparent; width: 100%; }
+
+/* Checkboxes (Before text) */
+.insa-f34-options-layout { display: flex; min-height: 150px; }
+.insa-checkbox-group { flex: 1.3; padding: 15px; display: flex; flex-direction: column; gap: 10px; }
+.insa-f34-check-label { display: flex; align-items: flex-start; gap: 12px; cursor: pointer; font-size: 0.95rem; line-height: 1.4; }
+.insa-f34-checkbox { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; }
+
+.insa-f34-footer { 
+  margin-top: 40px; 
+  width: 450px; 
+  padding-left: 5px;
+}
+
+.insa-footer-row { 
+  display: flex; 
+  align-items: flex-end; 
+  margin-bottom: 15px; 
+  gap: 10px;
+}
+
+.insa-footer-label { 
+  min-width: 90px; 
+  font-weight: bold; 
+  font-size: 1rem;
+}
+
+/* THE VISIBLE BLANK LINE CONTAINER */
+.insa-footer-line-container {
+  flex: 1;
+  border-bottom: 1.5px solid #000; /* Solid visible blank line */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.insa-footer-input { 
+  width: 100%;
+  border: none !important; 
+  outline: none !important; 
+  background: transparent !important; 
+  padding: 0 5px;
+  font-family: inherit;
+  font-size: 1rem;
+  height: 100%;
+}
+
+/* Print Logic */
+@media print {
+  .insa-footer-line-container {
+    border-bottom: 1pt solid #000 !important;
+  }
+}
+
+/* Form35 css code */
+/* Header Section */
+.insa-f35-header-container {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.insa-f35-header-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.insa-f35-header-label {
+  font-weight: bold;
+  min-width: 110px;
+  font-size: 1rem;
+}
+
+/* THE VISIBLE BLANK LINE */
+.insa-f35-visible-line {
+  width: 300px; /* Fixed length for a clean look */
+  border-bottom: 1.5px solid #000;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.insa-f35-header-input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+/* Table Design */
+.insa-f35-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+}
+
+.insa-f35-table th {
+  border: 1px solid #000;
+  padding: 12px;
+  background: #f2f2f2;
+  font-weight: bold;
+  text-align: center;
+}
+
+.insa-f35-table td {
+  border: 1px solid #000;
+  padding: 0;
+}
+
+.insa-f35-sn {
+  text-align: center;
+  font-weight: bold;
+  background: #fdfdfd;
+  width: 60px;
+}
+
+.insa-f35-table textarea {
+  width: 100%;
+  min-height: 60px;
+  border: none;
+  padding: 10px;
+  resize: none;
+  outline: none;
+  display: block;
+  font-family: inherit;
+  background: transparent;
+}
+
+/* Print Handling */
+@media print {
+  .insa-f35-visible-line {
+    border-bottom: 1pt solid #000 !important;
+  }
+}
+
+/* Form36 css code */
+.f36-wrapper { margin-top: 0 !important; }
+.f36-table-final { width: 100%; border-collapse: collapse; border: 1px solid #000; }
+.f36-table-final td { border: 1px solid #000; vertical-align: top; }
+.f36-num { width: 50px; text-align: center; font-weight: bold; background: #f9f9f9; padding: 10px 0; }
+.f36-label { width: 180px; font-weight: bold; padding: 10px; }
+
+/* Dates & Mitigation Styling */
+.f36-inner-row { display: flex; justify-content: space-between; padding: 12px 15px; align-items: center; }
+.f36-date-fillable { border: none; border-bottom: 1.5px solid #000; width: 140px; text-align: center; font-weight: bold; outline: none; background: transparent; }
+.f36-mit-label { height: 40px; display: flex; align-items: center; padding-left: 10px; font-weight: bold; font-size: 0.85rem; }
+.f36-status-box { width: 100%; height: 40px; border: none; outline: none; padding: 0 10px; font-weight: bold; }
+.border-top-black { border-top: 1px solid #000 !important; }
+
+/* Textarea & Lines */
+.f36-lines-cell { position: relative; }
+.f36-textarea-field { width: 100%; border: none; background: transparent; position: relative; z-index: 2; padding: 10px; line-height: 25px; resize: none; outline: none; }
+.f36-line-bg { height: 25px; border-bottom: 1px solid #eee; }
+
+/* Signature & Visible Footer Lines */
+.f36-footer-area { 
+  margin-top: 50px; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-end; 
+}
+
+.f36-signature { 
+  display: flex; 
+  width: 500px; 
+  margin-bottom: 20px; 
+  align-items: flex-end; 
+  gap: 10px;
+}
+
+.f36-sig-label { 
+  font-weight: bold; 
+  white-space: nowrap; 
+  padding-bottom: 3px;
+}
+
+/* THE VISIBLE BLANK LINE */
+.f36-visible-line-wrapper {
+  flex: 1;
+  border-bottom: 1.5px solid #000; /* Ensures the line is always visible */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f36-sig-input-line { 
+  width: 100%;
+  border: none !important; 
+  outline: none !important; 
+  background: transparent !important; 
+  font-size: 1rem; 
+  padding: 0 5px;
+}
+
+/* Inner Table Border Utilities */
+.border-top-black { border-top: 1px solid #000 !important; }
+
+@media print {
+  .f36-visible-line-wrapper {
+    border-bottom: 1pt solid #000 !important;
+  }
+}
+
+/* Form37 css code */
+/* Table Styles */
+.f37-table-summary { width: 100%; border-collapse: collapse; border: 1px solid #000; }
+.f37-th { border: 1px solid #000; padding: 10px; font-weight: bold; text-align: center; font-size: 0.9rem; }
+.f37-td { border: 1px solid #000; height: 45px; padding: 0; position: relative; }
+.f37-grid-input { width: 100%; height: 100%; border: none; outline: none; padding: 8px; resize: none; background: transparent; }
+
+/* Container for buttons below the table */
+.f37-external-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  padding-left: 2px;
+}
+
+.f37-control-btn {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #000;
+  background-color: rgb(215, 213, 213);
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+/* Ensure signature area doesn't have extra spacing issues */
+.f37-footer-block {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Hide buttons on print */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Signature Area */
+.f37-footer-block { 
+  margin-top: 50px; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-end; 
+}
+
+.f37-sig-wrapper { 
+  display: flex; 
+  width: 500px; 
+  margin-bottom: 20px; 
+  align-items: flex-end; 
+  gap: 5px;
+}
+
+.f37-sig-label { 
+  font-weight: bold; 
+  margin-right: 10px; 
+  white-space: nowrap; 
+  padding-bottom: 3px; /* Aligns label with the line baseline */
+}
+
+/* THE VISIBLE BLANK LINE */
+.f37-visible-line-wrapper {
+  flex: 1;
+  border-bottom: 1.5px solid #000; /* Solid visible blank line */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f37-sig-input-line { 
+  width: 100%;
+  border: none !important; 
+  outline: none !important; 
+  background: transparent !important; 
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+/* Print Handling */
+@media print {
+  .f37-visible-line-wrapper {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+
+/* Hide unwanted elements during print */
+@media print {
+  .no-print { display: none !important; }
+  .f37-table-summary { border-bottom: 2px solid #000; }
+}
+
+/* Form38 css code*/
+
+.f38-wrapper { width: 100%; padding: 10px; }
+.f38-dept-header {
+  display: flex;
+  align-items: flex-end; /* Aligns label and line on the same baseline */
+  margin-bottom: 25px;
+  width: 100%;
+  gap: 15px;
+}
+
+/* Label Styling */
+.f38-bold {
+  font-weight: bold;
+  white-space: nowrap;
+  font-size: 1.1rem;
+}
+
+/* THE VISIBLE BLANK LINE WRAPPER */
+.f38-line-wrapper {              /* Takes up all remaining width */
+  border-bottom: 1.5px solid #000; /* The persistent visible black line */
+  height: 30px;           /* Sets height for the input area */
+  display: flex;
+  align-items: flex-end;
+  width: 350px;
+}
+
+.f38-dept-input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 0 5px 2px 5px; /* Padding inside the line */
+}
+
+@media print {
+  .f38-line-wrapper {
+    border-bottom: 2px solid #000 !important;
+}
+}
+.f38-table { width: 100%; border-collapse: collapse; border: 1px solid #000; table-layout: fixed; }
+.f38-th.double-border { 
+  border: 4px double #000; /* High-fidelity double line from image */
+  padding: 8px 4px; 
+  font-size: 0.8rem; 
+  background: #fff; 
+  text-align: center;
+}
+
+.f38-td { border: 1px solid #000; height: 38px; padding: 0; }
+.f38-grid-input, .f38-grid-textarea { 
+  width: 100%; height: 100%; border: none; outline: none; 
+  padding: 4px; background: transparent; font-family: inherit; resize: none; 
+}
+
+.center-text { text-align: center; font-weight: bold; line-height: 38px; }
+.no-print { display: flex; gap: 10px; margin-top: 10px; }
+.f38-btn { width: 30px; height: 30px; cursor: pointer; border: 1px solid #000; background: rgb(202, 202, 202); }
+
+@media print { .no-print { display: none !important; } }
+
+/* Form39 css code */
+/* --- Generic Line Wrapper to ensure visibility --- */
+.f39-line-wrapper, .f39-inline-line-wrapper, .f39-final-line-wrapper {
+  border-bottom: 1.5px solid #000;
+  display: inline-flex;
+  align-items: flex-end;
+  height: 24px;
+}
+
+/* --- Top Header (Date & To) --- */
+.f39-header-wrapper { width: 100%; margin-bottom: 25px; }
+.f39-top-row { display: flex; justify-content: flex-end; margin-bottom: 15px; }
+.f39-date-block, .f39-to-block { display: flex; align-items: flex-end; }
+.f39-label { font-weight: bold; margin-right: 10px; white-space: nowrap; }
+
+.date-line { width: 180px; }
+.to-line { width: 400px; }
+
+.f39-header-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+}
+
+/* --- Table Styles --- */
+.f39-main-table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  border: 1px solid #000; 
+  table-layout: fixed; /* Ensures column widths are respected */
+}
+
+.f39-th { 
+  border: 1px solid #000; 
+  padding: 12px 8px; 
+  background: #f2f2f2; 
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.f39-td { 
+  border: 1px solid #000; 
+  padding: 0;
+  vertical-align: top; /* Important for multi-line text */
+}
+
+.f39-sn-cell {
+  text-align: center;
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+.f39-cell-textarea {
+  width: 100%;
+  min-height: 40px;
+  border: none;
+  outline: none;
+  padding: 8px;
+  background: transparent;
+  resize: vertical; /* User can expand if needed */
+  font-family: inherit;
+  font-size: 0.9rem;
+  display: block;
+}
+
+/* --- Refined Button Styling --- */
+.f39-controls {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.f39-add-btn, .f39-remove-btn {
+  padding: 6px 15px;
+  border: 1.5px solid #000;
+  background: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  border-radius: 4px;
+}
+
+.f39-add-btn:hover {
+  background: #e6fffa;
+  border-color: #2c7a7b;
+}
+
+.f39-remove-btn:hover {
+  background: #fff5f5;
+  border-color: #c53030;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* --- Footer and Inline Blanks --- */
+.f39-footer-wrapper { margin-top: 40px; line-height: 2.5; }
+.f39-inline-line-wrapper { width: 200px; margin: 0 8px; vertical-align: middle; }
+.f39-inline-blank { width: 100%; border: none !important; outline: none; text-align: center; }
+
+@media print {
+  .f39-line-wrapper, .f39-inline-line-wrapper, .f39-final-line-wrapper {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+
+/* Form40 css code */
+/* Header & Line Logic */
+.f40-header-wrapper { width: 100%; margin-bottom: 30px; }
+.f40-header-row { display: flex; width: 100%; margin-bottom: 15px; }
+.f40-flex-end { justify-content: flex-end; }
+.date-width { width: 300px; }
+.to-width { width: 500px; }
+
+.f40-line-wrapper { display: flex; align-items: flex-end; width: 100%; gap: 10px; }
+.f40-label { font-weight: bold; font-size: 1.1rem; white-space: nowrap; }
+
+/* THE VISIBLE BLANK LINE */
+.f40-visible-line {
+  flex-grow: 1;
+  border-bottom: 1.5px solid #000;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f40-blank-line {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+}
+
+/* Table Grid */
+.f40-table { width: 100%; border-collapse: collapse; border: 1px solid #000; }
+.f40-th { border: 1px solid #000; padding: 12px 5px; font-weight: normal; background: #fff; text-align: center; font-size: 0.85rem; }
+.f40-td { border: 1px solid #000; height: 35px; padding: 0; }
+.f40-cell-input { width: 100%; height: 100%; border: none; outline: none; padding: 0 8px; }
+.f40-sn-cell { text-align: center; font-weight: bold; line-height: 35px; }
+
+.f40-footer-container { margin-top: 40px; line-height: 2.8; }
+.f40-inline-line-wrapper {
+  display: inline-flex;
+  border-bottom: 1.5px solid #000;
+  width: 180px;
+  margin: 0 10px;
+  height: 24px;
+  vertical-align: middle;
+}
+.f40-inline-blank { width: 100%; border: none !important; text-align: center; outline: none; }
+
+.f40-sig-area { display: flex; justify-content: flex-end; margin-top: 60px; }
+.f40-sig-block { width: 350px; }
+.f40-sig-label-bottom { font-weight: bold; font-size: 1rem; text-align: center; margin-top: 5px; }
+
+@media print {
+  .f40-visible-line, .f40-inline-line-wrapper {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+
+/* Buttons & Print */
+.f40-controls { margin-top: 15px; display: flex; gap: 10px; }
+.f40-btn { width: 32px; height: 32px; border: 1.5px solid #000; cursor: pointer; background: #fff; font-weight: bold; border-radius: 4px;}
+
+@media print {
+  .no-print { display: none !important; }
+  .f40-blank-line, .f40-inline-blank { border-bottom: 2px solid #000 !important; }
+}
+
+/* Form41 css code */
+.f41-header-section { margin-bottom: 25px; }
+.f41-date-row { display: flex; justify-content: flex-end; align-items: flex-end; margin-bottom: 15px; }
+.f41-to-row { display: flex; align-items: flex-end; margin-bottom: 10px; }
+.f41-label { font-weight: bold; margin-right: 10px; white-space: nowrap; }
+
+/* THE VISIBLE BLANK LINE WRAPPERS */
+.f41-visible-line {
+  border-bottom: 1.5px solid black;
+  display: flex;
+  align-items: flex-end;
+  height: 28px;
+}
+
+.f41-underline-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+.date-width { width: 250px; }
+.to-width { width: 500px; }
+.full-width { width: 100%; }
+
+.f41-main-table { width: 100%; border-collapse: collapse; border: 1px solid black; }
+.f41-th { border: 1px solid black; padding: 12px 5px; font-weight: bold; background: #fff; text-align: center; font-size: 0.9rem; }
+.f41-td { border: 1px solid black; height: 32px; padding: 0; }
+.f41-cell-input { width: 100%; height: 100%; border: none; outline: none; padding: 0 5px; }
+.center-text { text-align: center; font-weight: bold; }
+
+
+.f41-footer-section { margin-top: 40px; line-height: 2.8; }
+.f41-inline-line-wrapper {
+  display: inline-flex;
+  border-bottom: 1.5px solid black;
+  width: 200px;
+  margin: 0 10px;
+  height: 24px;
+  vertical-align: middle;
+}
+.f41-inline-underline { width: 100%; border: none !important; text-align: center; outline: none; }
+
+.f41-signature-block { display: flex; justify-content: flex-end; margin-top: 60px; }
+.f41-sig-line-container { width: 350px; text-align: center; }
+.f41-sig-label { margin-top: 8px; font-weight: bold; font-size: 1rem; }
+
+@media print {
+  .f41-visible-line, .f41-inline-line-wrapper {
+    border-bottom: 1.5pt solid black !important;
+  }
+}
+
+/* Controls */
+.f41-controls { margin-top: 15px; display: flex; gap: 10px; }
+
+/* Form42 css code */
+.f42-header-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+}
+
+.f42-top-right-block {
+  width: 280px;
+}
+
+.f42-header-line {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.f42-header-line span {
+  min-width: 50px;
+  font-weight: bold;
+}
+
+/* THE VISIBLE BLANK LINE WRAPPER */
+.f42-visible-line {
+  border-bottom: 1.5px solid black;
+  display: flex;
+  align-items: flex-end;
+  height: 28px;
+  flex-grow: 1;
+}
+
+.f42-underline-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+.header-width { max-width: 200px; }
+.footer-width { width: 350px; }
+
+/* Grid Styles */
+.f42-main-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+
+.f42-th {
+  border: 1px solid black;
+  padding: 8px 4px;
+  background-color: white;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.f42-td {
+  border: 1px solid black;
+  height: 28px;
+  padding: 0;
+}
+
+.f42-cell-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 5px;
+}
+
+.center-text {
+  text-align: center;
+}
+
+/* Footer Registered By Line */
+.f42-footer-section { margin-top: 50px; }
+.f42-registered-by-wrapper { display: flex; align-items: flex-end; width: 500px; gap: 10px; }
+.f42-label { font-weight: bold; white-space: nowrap; }
+
+@media print {
+  .f42-visible-line {
+    border-bottom: 1.5pt solid black !important;
+}
+}
+
+/* Form43 css code */
+.f43-wrapper { width: 100%; }
+.f43-main-table { width: 100%; border-collapse: collapse; border: 2px solid #000; table-layout: fixed; }
+.f43-label { border: 1px solid #000; padding: 8px; font-size: 0.9rem; background: #fff; }
+.f43-val { border: 1px solid #000; padding: 4px; vertical-align: middle; }
+.f43-val input { width: 100%; border: none; outline: none; background: transparent; }
+
+.f43-dot-line { width: 150px !important; border-bottom: 1.5px solid #000 !important; }
+.f43-flex-inputs { display: flex; height: 100%; }
+.f43-flex-inputs input { flex: 1; height: 30px; }
+.border-right { border-right: 1px solid #000 !important; }
+
+.f43-section-title { 
+  text-align: center; border: 2px solid #000; padding: 4px; 
+  font-weight: bold; background: #fff; border-bottom: none;
+}
+.f43-area { 
+  width: 100%; border: none; outline: none; padding: 10px; 
+  resize: none; display: block; font-family: inherit;
+}
+.border-all { border: 2px solid #000 !important; }
+.f43-note { border-left: 2px solid #000; border-right: 2px solid #000; padding: 5px 10px; font-size: 0.8rem; }
+
+/* Signature Styles */
+.f43-sig-container { 
+  display: flex; 
+  justify-content: space-between; 
+  margin-top: 50px; 
+  gap: 40px;
+}
+
+.f43-sig-side { 
+  width: 48%; 
+}
+
+.f43-sig-head { 
+  font-weight: bold; 
+  text-transform: uppercase;
+  margin-bottom: 20px; 
+  font-size: 1rem; 
+  border-bottom: 1px solid #000;
+  display: inline-block;
+}
+
+.f43-sig-row { 
+  display: flex; 
+  align-items: flex-end; 
+  margin-bottom: 15px; 
+}
+
+.f43-field-label { 
+  min-width: 50px; 
+  font-weight: bold;
+}
+
+/* THE VISIBLE BLANK LINE WRAPPER */
+.f43-visible-line { 
+  border-bottom: 1px solid #000; /* Persistent visible line */
+  height: 24px;
+  display: flex;
+  align-items: flex-end;
+  margin-left: 8px;
+}
+
+.f43-sig-line { 
+  width: 100%;
+  border: none !important; 
+  outline: none !important; 
+  background: transparent !important; 
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+/* Print Handling */
+@media print {
+  .f43-visible-line {
+    border-bottom: 1pt solid #000 !important;
+  }
+}
+
+/* Form44 css code */
+/* Fiscal Header */
+/* Container for the fiscal year row */
+.f44-fiscal-row {
+  display: flex;
+  align-items: flex-end; /* Aligns text and underline on the same baseline */
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.f44-label {
+  font-weight: bold;
+  white-space: nowrap;
+  font-size: 1rem;
+}
+
+/* THE VISIBLE BLANK LINE */
+.f44-visible-line-wrapper {
+  flex-grow: 1;           /* Allows the line to span the remaining width */
+  max-width: 200px;       /* Constrains the line length for the year */
+  border-bottom: 2px solid #000; /* Solid visible underline */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f44-dot-line {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  padding: 0 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Print support to ensure the line appears on physical paper */
+@media print {
+  .f44-visible-line-wrapper {
+    border-bottom: 2pt solid #000 !important;
+  }
+}
+
+/* Table Grid Styles */
+.f44-plan-table { width: 100%; border-collapse: collapse; border: 2px solid #000; table-layout: fixed; }
+.f44-th { border: 1px solid #000; background-color: #fff; padding: 5px; font-size: 0.85rem; text-align: center; }
+.f44-th-small { border: 1px solid #000; width: 25px; font-size: 0.75rem; text-align: center; }
+
+.f44-td { border: 1px solid #000; height: 35px; padding: 0; }
+.f44-td-small { border: 1px solid #000; width: 25px; padding: 0; }
+
+.f44-cell-input { width: 100%; height: 100%; border: none; outline: none; padding: 0 4px; font-size: 0.85rem; }
+.center-text { text-align: center; }
+
+/* Control Buttons */
+.f44-controls { margin-top: 15px; display: flex; gap: 10px; }
+
+@media print {
+  .no-print { display: none !important; }
+  .f44-plan-table { width: 100% !important; }
+}
+
+/* Form45 css code */
+/* Table Layout */
+.f45-main-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #000;
+  table-layout: fixed; /* Ensures columns stay organized */
+}
+
+/* Header Styling - Bold and Professional */
+.f45-th {
+  border: 1px solid #000;
+  padding: 10px 4px;
+  background-color: #fff;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* Cell Styling */
+.f45-td {
+  border: 1px solid #000;
+  height: 30px;
+  padding: 0;
+}
+
+.f45-cell-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 5px;
+  font-size: 0.85rem;
+  background: transparent;
+}
+
+/* Footer Note Styling */
+.f45-footer-note {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.f45-controls {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Print Optimization */
+@media print {
+  .f45-main-table {
+    border-width: 1px;
+  }
+  .f45-th {
+    background-color: transparent !important;
+  }
+}
+
+/* Form46 css code*/
+/* Department Header */
+.f46-header { 
+  margin-bottom: 30px; 
+  display: flex; 
+  align-items: flex-end; 
+}
+
+.f46-label-gray { 
+  color: #666; 
+  margin-right: 10px; 
+  font-weight: bold; 
+}
+
+/* Persistent underline for Header */
+.f46-visible-line-header {
+  border-bottom: 1.5px solid #000;
+  width: 350px; /* Fixed width instead of flex */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f46-dept-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+}
+
+/* Objectives List */
+.f46-list-container { 
+  margin-bottom: 40px; 
+  padding-left: 10px; 
+}
+
+.f46-obj-item { 
+  margin-bottom: 25px; 
+}
+
+.f46-obj-title { 
+  font-weight: bold; 
+  font-size: 1.1rem; 
+  margin-bottom: 8px; 
+}
+
+.f46-obj-input-row { 
+  display: flex; 
+  align-items: center; 
+}
+
+.f46-arrow { 
+  margin-right: 15px; 
+  font-size: 1.2rem; 
+  color: #333;
+}
+
+/* Persistent underline for each Objective */
+.f46-visible-line-obj {
+  border-bottom: 1.5px solid #000;
+  width: 90%; /* Percentage width instead of flex: 1 */
+  height: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f46-full-underline-input { 
+  width: 100%;
+  border: none !important; 
+  outline: none; 
+  background: transparent; 
+  padding: 0 10px;
+  font-size: 1rem;
+}
+
+/* Print Handling */
+@media print {
+  .f46-visible-line-header, 
+  .f46-visible-line-obj {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+
+/* Planning Table */
+.f46-table-wrapper { width: 100%; margin-top: 20px; }
+.f46-plan-table { width: 100%; border-collapse: collapse; border: 2.5px solid #000; table-layout: fixed; }
+.f46-th { border: 1.5px solid #000; padding: 10px 5px; background: #fff; font-size: 0.9rem; text-align: left; }
+.f46-td { border: 1.5px solid #000; padding: 0; vertical-align: top; }
+.f46-cell-area { width: 100%; border: none; outline: none; padding: 8px; resize: none; font-family: inherit; font-size: 0.85rem; background: transparent; }
+
+@media print {
+  .f46-full-underline { border-bottom: 1px solid #000 !important; }
+  .f46-dashed-input { border-bottom: 1.5px dashed #888 !important; }
+}
+
+/* Form47 css code */
+/* Table Grid Styling */
+.f47-main-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #000;
+  table-layout: fixed;
+}
+
+.f47-th {
+  border: 1px solid #000;
+  padding: 8px 4px;
+  background-color: #fff;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.2;
+}
+
+.f47-td {
+  border: 1px solid #000;
+  padding: 0;
+  vertical-align: top;
+}
+
+/* Cell Inputs */
+.f47-cell-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 5px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  resize: none;
+  background: transparent;
+  display: block;
+}
+
+.center-text {
+  text-align: center;
+  padding-top: 8px;
+  font-weight: bold;
+}
+
+/* Container for + and - buttons */
+.insa-mini-btn-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+@media print {
+  .f47-main-table {
+    border-width: 1.5px;
+  }
+}
+
+/* Form48 css code */
+/* Metadata Section */
+.f48-meta-container {
+  margin-bottom: 30px;
+}
+
+.f48-meta-row {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 15px;
+}
+
+.f48-meta-label {
+  min-width: 250px;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.f48-visible-line-meta {
+  border-bottom: 1.5px solid #000;
+  width: 350px; /* Fixed width instead of flex */
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f48-meta-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 8px;
+}
+
+/* Table Styling */
+.f48-table { width: 100%; border-collapse: collapse; border: 1.5px solid #000; table-layout: fixed; }
+.f48-th-small { width: 40px; border: 1px solid #000; font-size: 0.8rem; }
+.f48-th-name { width: 150px; border: 1px solid #000; font-size: 0.85rem; }
+.f48-th-sig { border: 1px solid #000; font-style: italic; font-size: 1.1rem; }
+.f48-th-day { border: 1px solid #000; font-size: 0.8rem; background: #f9f9f9; }
+.f48-th-sub { border: 1px solid #000; font-size: 0.7rem; width: 45px; }
+
+.f48-td { border: 1px solid #000; height: 32px; padding: 0; }
+.f48-cell { width: 100%; height: 100%; border: none; outline: none; background: transparent; padding: 0 4px; font-size: 0.85rem; }
+.center { text-align: center; }
+
+/* Footer Styling */
+.f48-footer { margin-top: 30px; }
+.f48-sig-container {
+  margin-top: 40px;
+}
+
+.f48-sig-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.f48-sig-block {
+  display: flex;
+  align-items: flex-end;
+}
+
+.f48-sig-label {
+  font-weight: bold;
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+/* Visible lines for signature area */
+.f48-visible-line-sig {
+  border-bottom: 1.5px solid #000;
+  height: 28px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sig-width { width: 300px; }
+.date-width { width: 180px; }
+
+.f48-sig-input {
+  width: 100%;
+  border: none !important;
+  outline: none;
+  background: transparent;
+  padding: 0 5px;
+}
+
+/* Print Handling */
+@media print {
+  .f48-visible-line-meta, 
+  .f48-visible-line-sig {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+.f48-notes { font-size: 0.9rem; line-height: 1.6; font-weight: 500; }
+
+@media print {
+  .f48-table { font-size: 10pt; }
+}
+
+/* Form49 css code */
+/* Header Container */
+.mri-header-container {
+  margin-bottom: 30px;
+}
+
+/* Row Layout */
+.mri-header-row { 
+  display: flex; 
+  align-items: flex-end; 
+  margin-bottom: 20px; 
+}
+
+/* Label Styling */
+.mri-header-label { 
+  min-width: 280px; 
+  font-size: 1rem; 
+  white-space: nowrap;
+}
+
+/* THE VISIBLE BLANK LINE WRAPPER */
+.mri-visible-line-wrapper {
+  width: 300px;
+  border-bottom: 1.5px solid #000; /* Solid black visible line */
+  height: 26px;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* Input Styling */
+.mri-fill-line { 
+  width: 100%;
+  border: none !important; 
+  outline: none !important; 
+  background: transparent !important; 
+  padding: 0 5px; 
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+/* Print Handling - ensures lines appear on physical paper */
+@media print {
+  .mri-visible-line-wrapper {
+    border-bottom: 1.5pt solid #000 !important;
+  }
+}
+
+/* Table and Cell Styling */
+.mri-table { width: 100%; border-collapse: collapse; border: 1.5px solid #000; table-layout: fixed; }
+.mri-th { border: 1px solid #000; background: #fff; font-size: 0.85rem; padding: 6px; text-align: center; vertical-align: middle; }
+.mri-th-sub { border: 1px solid #000; font-size: 0.75rem; padding: 4px; text-align: center; }
+.mri-td { border: 1px solid #000; height: 35px; padding: 0; }
+.mri-input { width: 100%; height: 100%; border: none; outline: none; background: transparent; padding: 0 5px; font-size: 0.85rem; }
+
+/* Column Width Adjustments */
+.w-drc { width: 80px; }
+.center { text-align: center; }
+
+/* Button Styling */
+.insa-mini-btn-container { margin-top: 12px; display: flex; gap: 8px; }
+.insa-mini-btn { width: 32px; height: 32px; cursor: pointer; border: 1px solid #000; background: #fff; font-weight: bold; border-radius: 4px; font-size: 1.2rem; }
+.insa-mini-btn:hover { background: #f0f0f0; }
+
+@media print { .no-print { display: none; } }
+
+/* Form50 css code */
+/* Container Spacing */
+.f50-meta-container { margin-bottom: 20px; text-align: right; }
+.f50-address-container { margin-bottom: 30px; }
+.f50-details-container { margin-bottom: 30px; }
+.f50-reason-container { margin-bottom: 40px; }
+
+/* Structural Visible Lines */
+.f50-visible-line {
+  border-bottom: 1px solid #000;
+  display: inline-flex;
+  align-items: flex-end;
+  height: 24px;
+}
+
+.f50-input-field {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  padding: 0 5px;
+  font-size: 1rem;
+}
+
+/* Metadata Styling */
+.f50-meta-row { display: flex; justify-content: flex-end; align-items: flex-end; margin-bottom: 5px; gap: 10px; }
+.f50-meta-subtext { font-size: 0.7rem; padding-right: 80px; margin-bottom: 10px; }
+.meta-width { width: 300px; }
+
+/* Address Styling */
+.f50-address-row { display: flex; align-items: flex-end; gap: 10px; }
+.f50-label { font-size: 1rem; white-space: nowrap; }
+.f50-sub-label { font-size: 0.9rem; text-align: center; width: 80%; margin: 2px 0 15px 0; }
+.long-line { width: 80%; }
+
+/* Detail Styling */
+.f50-detail-row { display: flex; align-items: flex-end; margin-bottom: 12px; gap: 10px; }
+.full-line { width: 80%; }
+.short-line { width: 40%; }
+
+/* Reason Styling */
+.f50-reason-header { font-weight: bold; margin-bottom: 10px; }
+.reason-line { width: 100%; margin-bottom: 8px; }
+
+/* Signature Styling */
+.f50-sig-row { display: flex; justify-content: flex-start; gap: 50px; }
+.f50-sig-block { display: flex; align-items: flex-end; gap: 10px; }
+.sig-name-width { width: 250px; }
+.sig-width { width: 300px; }
+
+@media print {
+  .f50-visible-line { border-bottom: 1pt solid #000 !important; }
+}
+
+/*  Form 51-----Box logic from Image 3 */
+.f51-empty-grid-box {
+  display: flex;
+  width: 100%;
+  border: 1px solid #000;
+  height: 45px;
+  margin: 15px 0;
+}
+.f51-box-partition-left {
+  flex: 1;
+  border-right: 1px solid #000;
+}
+.f51-box-partition-right {
+  flex: 3;
+}
+
+/* Subject Styling */
+.f51-subject-center {
+  text-align: center;
+  margin: 25px 0;
+}
+.f51-subject-bold-underlined {
+  text-decoration: underline;
+  font-size: 1.05rem;
+}
+
+/* General Layout */
+.f51-top-header { margin-bottom: 15px; }
+.f51-org-title { font-weight: bold; margin-top: 5px; }
+.f51-body-content { line-height: 2.3; margin-bottom: 25px; }
+.f51-appt-container { display: flex; flex-wrap: wrap; gap: 5px; align-items: baseline; margin-bottom: 40px; }
+.f51-footer-align { display: flex; flex-direction: column; align-items: flex-end; width: 100%; }
+.f51-signature-stack { text-align: center; margin-right: 45px; }
+.f51-position-label { font-weight: bold; margin-top: 8px; }
+
+/* The Blank Line Effect (Unchanged) */
+.insa-blank-line-input {
+  border: none !important;
+  border-bottom: 1.5px dotted #000 !important;
+  background: transparent !important;
+  outline: none;
+  text-align: center;
+}
+
+/* Line Widths */
+.f51-long-line { width: 320px; }
+.f51-date-line { width: 140px; }
+.f51-small-line { width: 100px; }
+.f51-med-line { width: 200px; }
+
+
+/* form52----Metadata Styles */
+.f52-metadata-container { margin-bottom: 30px; }
+.f52-meta-row { display: flex; align-items: flex-end; margin-bottom: 12px; width: 100%; }
+.f52-meta-labels { display: flex; flex-direction: column; min-width: 220px; font-weight: bold; }
+.f52-en-sub { font-size: 0.85rem; font-weight: normal; color: #444; }
+.f52-flex-line { flex-grow: 1; margin-left: 10px; }
+
+/* Table Styles */
+.f52-table-wrapper { margin: 40px 0; }
+.f52-custom-table { width: 100%; border-collapse: collapse; border: 2px solid #000; }
+.f52-custom-table th, .f52-custom-table td { border: 1px solid #000; padding: 10px; text-align: left; }
+.f52-custom-table th span { font-weight: normal; font-size: 0.8rem; }
+.f52-table-input { width: 100%; border: none; outline: none; background: transparent; }
+
+/* Footer Styles */
+.f52-footer-container { margin-top: 50px; border-top: 1px solid #ccc; padding-top: 20px; }
+.f52-dept-head-label { margin-bottom: 20px; }
+.f52-sig-grid { display: flex; justify-content: space-between; }
+.f52-sig-col { flex: 2; }
+.f52-sig-row { display: flex; align-items: flex-end; margin-bottom: 15px; }
+.f52-sig-labels { min-width: 100px; font-size: 0.9rem; font-weight: bold; }
+
+/* Reuse the Blank Line class */
+.insa-blank-line-input {
+  border: none !important;
+  border-bottom: 1.5px dotted #000 !important;
+  background: transparent !important;
+  outline: none;
+  padding: 0 5px;
+}
+
+.cursor-left-align {
+  text-align: left !important;  /* Moves cursor to the beginning */
+  padding-left: 5px !important; /* Slight gap so it doesn't touch the label */
+  text-indent: 0 !important;
+}
+
+/* Form53 */
+/* FORM 53 SPECIFIC STYLES */
+
+.f53-section-title {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin: 25px 0 10px 0;
+  color: black;
+  text-align: left;
+}
+
+.f53-row-item {
+  display: flex;
+  align-items: baseline;
+  margin-left: 25px;
+  margin-bottom: 12px;
+}
+
+.f53-bullet {
+  margin-right: 12px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.f53-field-label {
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+.f53-field-label-mid {
+  margin-left: 20px;
+  margin-right: 10px;
+}
+
+/* THE VISIBLE LINE */
+.insa-blank-line-input {
+  border: none !important;
+  border-bottom: 1.5px solid #000000 !important; /* Visible Black Line */
+  background: transparent !important;
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0 5px 2px 5px !important;
+  color: black;
+}
+
+.f53-flex-fill { flex: 1; }
+.f53-phone-width { width: 220px; }
+
+.cursor-left-align {
+  text-align: left !important;
+}
+
+/* Form54 */
+/* THE VISIBLE BLANK LINE - Adjusted for length control */
+.insa-blank-line-input {
+  border: none !important;
+  border-bottom: 0.5px solid #000000 !important;
+  background: transparent !important;
+  outline: none;
+  font-family: inherit;
+  padding: 0 5px;
+  margin-left: 10px;
+}
+
+.f-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.f-label-bold {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Specific length for committee signature lines */
+.f-sig-line {
+  width: 120px !important;
+  margin-right: 15px;
+}
+
+/* The circled numbers in the image */
+.f-circle-num {
+  background: #000;
+  color: #fff;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  margin-right: 10px;
+}
+
+.f-numbered-row {
+  display: flex;
+  align-items: center;
+  margin: 8px 0 8px 40px;
+}
+
+.f-short-line {
+  width: 250px;
+}
+
+/* Form54 */
+.f54-section { margin-bottom: 25px; font-family: 'Nyala', sans-serif; }
+.f54-main-title { text-align: center; text-decoration: underline; font-weight: bold; font-size: 22px; margin-bottom: 20px; }
+.f54-underline-bold { text-decoration: underline; font-weight: bold; margin-bottom: 15px; }
+
+/* General row styling with visible dotted lines */
+.f54-flex-row { display: flex; align-items: flex-end; margin-bottom: 12px; gap: 10px; }
+.f54-num-icon { font-size: 1.2rem; font-weight: bold; }
+.f54-label-text { font-weight: bold; min-width: 50px; white-space: nowrap; }
+
+.f54-dotted-line-fill {
+    border-bottom: 1.5px solid #000; /* Increased thickness for visibility */
+}
+
+/* Testimony Area - 10 Lines */
+.f54-testimony-container { margin: 20px 0; }
+.f54-full-width-line {
+    border-bottom: 1.5px solid #000;
+    height: 35px;
+    display: flex;
+    align-items: flex-end;
+}
+
+/* Witness Signature Line - Centered and limited width */
+.f54-witness-sig-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 10px;
+    margin: 40px auto;
+}
+.f54-sig-width { max-width: 300px; flex: none; width: 250px; }
+
+/* Final Footer - 3 Lines */
+.f54-committee-footer { margin-top: 50px; }
+.f54-footer-label { font-weight: bold; margin-bottom: 15px; }
+.f54-sig-row-wrapper { display: flex; justify-content: space-between; gap: 20px; width: 100%; }
+.f54-sig-underline { flex: 1; border-bottom: 2px solid #000; height: 30px; }
+
+/* Input Reset */
+.f54-section input, .f54-testimony-container input, .f54-committee-footer input, .f54-witness-sig-container input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    padding-bottom: 2px;
+}
+
+/* Form55 */
+/* Container for the Top Grid - Enlarged */
+.f55-memo-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-top: 1px dashed #ccc;
+  border-left: 1px dashed #ccc;
+  margin-bottom: 30px;
+  max-width: 950px; /* Increased from 800px */
+}
+
+/* Individual Rows */
+.f55-memo-row {
+  display: flex;
+  border-bottom: 1px dashed #ccc;
+  min-height: 55px; /* Increased base height */
+}
+
+/* Height for Subject and Copy fields */
+.f55-row-large {
+  min-height: 80px;
+}
+
+/* Label Section */
+.f55-memo-label {
+  width: 180px; /* Wider label section */
+  padding: 12px;
+  font-weight: bold;
+  border-right: 1px dashed #ccc;
+  background-color: #f9f9f9;
+  display: flex;
+  align-items: center;
+}
+
+/* Input/Textarea Section */
+.f55-memo-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-right: 1px dashed #ccc;
+}
+
+/* Textarea Specific Styling */
+.f55-memo-textarea {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+  padding: 8px 0;
+}
+
+.f55-memo-input-box input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Form59 css style */
+.f59-main-wrapper {
+  padding: 60px;
+  font-family: 'Nyala', sans-serif;
+  color: black;
+  line-height: 2.8; /* Extra space for visible lines */
+}
+
+.f59-top-date-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.f59-recipient-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 45px;
+}
+
+.f59-header-title {
+  text-align: center;
+  text-decoration: underline;
+  font-weight: bold;
+  margin-bottom: 40px;
+  font-size: 24px;
+}
+
+.f59-paragraph-body {
+  text-align: justify;
+  font-size: 19px;
+  word-spacing: 2px;
+}
+
+/* FIX: The Visible Solid Line Wrapper */
+.f59-input-wrapper {
+  display: inline-flex;
+  border-bottom: 2px solid black; /* THE VISIBLE SOLID LINE */
+  height: 22px; /* Fixed height to keep cursor on the line */
+  margin: 0 5px;
+  vertical-align: baseline;
+}
+
+.f59-inline-gap {
+  margin: 0 10px;
+}
+
+/* Signature Styling */
+.f59-signature-footer {
+  margin-top: 80px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.f59-sig-block {
+  width: 380px;
+  text-align: center;
+}
+
+.f59-sig-text {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.f59-full-sig {
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* FIX: Input field perfectly overlapping the line */
+.f59-main-wrapper input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  text-align: center;
+  font-size: 18px;
+  font-family: inherit;
+  padding: 0;
+  margin: 0;
+  height: 100%; /* Cursor will now follow the input height */
+  line-height: 22px;
+}
+
+/* Ensure placeholder or empty state still shows line */
+.f59-input-wrapper:after {
+  content: "";
+}
+
+/* Form60 css code */
+.f60-section {
+  margin-bottom: 25px;
+}
+
+/* Header Info Fields */
+.f60-field-row {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.f60-label {
+  font-weight: bold;
+  white-space: nowrap;
+  font-size: 18px;
+}
+
+.f60-input-wrapper {
+  border-bottom: 2px solid black; /* Visible Solid Line */
+  height: 26px;
+}
+
+/* Section Titles */
+.f60-section-header {
+  margin: 30px 0 10px 0;
+}
+
+.f60-title-text {
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.f60-title-underline {
+  width: 250px;
+  border-bottom: 2px solid black;
+  margin-top: 4px;
+}
+
+/* Body Lines */
+.f60-lines-container {
+  margin-bottom: 30px;
+}
+
+.f60-body-line {
+  border-bottom: 1.5px solid #000;
+  height: 38px;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* Footer Signature Styling */
+.f60-footer-container {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.f60-sig-align-right {
+  align-self: flex-end;
+  width: 380px;
+}
+
+.f60-sig-row {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 10px;
+  gap: 15px;
+}
+
+.f60-sig-label {
+    min-width: 50px;
+}
+
+.f60-sig-line {
+  border-bottom: 2px solid black;
+}
+
+.f60-footer-note {
+  margin-top: 30px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Input Cursor Fixes */
+.f60-section input, 
+.f60-lines-container input, 
+.f60-footer-container input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  padding: 0 0 2px 5px;
+  font-size: 18px;
+  font-family: 'Nyala', sans-serif;
+  height: 100%;
+}
+
+/* Form61 csss code */
+.f61-main-canvas {
+  padding: 60px;
+  font-family: 'Nyala', sans-serif;
+  line-height: 2.8;
+  color: black;
+}
+
+.f61-top-date {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.f61-recipient-line {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.f61-title-underline-text {
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 40px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* Base style for all visible solid lines */
+.f61-solid-border-box {
+  display: inline-flex;
+  border-bottom: 2px solid black;
+  height: 24px;
+  vertical-align: baseline;
+  margin: 0 5px;
+}
+
+.f61-body-content {
+  text-align: justify;
+  font-size: 19px;
+}
+
+/* Container for the footer, pushed to the right */
+.f61-footer-sig-wrapper {
+  margin-top: 70px;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 10px;
+}
+
+.f61-sig-column {
+  width: 400px; /* Width of the signature area */
+  text-align: center;
+}
+
+.f61-sig-title {
+  font-weight: bold;
+  font-size: 19px;
+  margin-bottom: 10px;
+  font-family: 'Nyala', sans-serif;
+}
+
+/* Flex row to put label and line side-by-side */
+.f61-label-and-line-row {
+  display: flex;
+  align-items: flex-end; /* Aligns the bottom of the text with the line */
+  width: 100%;
+}
+
+.f61-side-label {
+  font-size: 19px;
+  font-family: 'Nyala', sans-serif;
+  padding-right: 8px; /* Space between the word and the start of the line */
+  white-space: nowrap;
+}
+
+/* THE LINE: Starts next to the word and extends to the right */
+.f61-extending-line {/* Takes up all remaining space in the 400px column */
+  border-bottom: 2px solid black; /* The visible solid line */
+  height: 25px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.f61-clean-input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  font-size: 18px;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  height: 100%;
+}
+
+/* Global Input Setup */
+.f61-main-canvas input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  text-align: center;
+  font-size: 19px;
+  height: 100%;
+}
+
+/* Form62 css code */
+.f62-container {
+  padding: 60px;
+  font-family: 'Nyala', sans-serif;
+  color: black;
+}
+
+.f62-to-row {
+  margin-bottom: 5px;
+  font-size: 19px;
+}
+
+.f62-bold-underlined {
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 20px;
+}
+
+.f62-subject-box {
+  text-align: center;
+  margin: 50px 0;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.f62-subject-underline {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Paragraph styling to match the image flow */
+.f62-main-text {
+  text-align: justify;
+  font-size: 19px;
+  line-height: 2.5;
+  margin-bottom: 40px;
+}
+
+.f62-appt-line {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Inline Blank Line Style */
+.f62-inline-line {
+  display: inline-flex;
+  border-bottom: 1px solid black;
+  height: 22px;
+  margin: 0 5px;
+  vertical-align: baseline;
+}
+
+/* Signature Section pushed to bottom right */
+.f62-footer-sig {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.f62-closing {
+  margin-bottom: 40px;
+  padding-right: 40px;
+  font-size: 19px;
+}
+
+.f62-sig-area {
+  width: 380px;
+  text-align: center;
+}
+
+.f62-sig-row {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+}
+
+.f62-sig-underline-next {
+  flex: 1;
+  border-bottom: 1px solid black;
+  margin-left: 10px;
+  height: 25px;
+}
+
+.f62-title-label {
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+/* Reset for Input fields */
+.f62-container input {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  text-align: center;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+/* Form63 css code */
+.f63-header-area {
+  margin-bottom: 30px;
+}
+
+.f63-date-line {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.f63-recipient-line {
+  display: flex;
+  gap: 10px;
+  font-size: 19px;
+}
+
+.f63-title-box {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.f63-title-underlined {
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 22px;
+}
+
+.f63-paragraph {
+  text-align: justify;
+  font-size: 19px;
+  line-height: 2.8;
+}
+
+/* Reusable fillable blank line */
+.f63-fill-line {
+  display: inline-flex;
+  border-bottom: 2px solid black;
+  height: 24px;
+  vertical-align: baseline;
+}
+
+.f63-inline {
+  margin: 0 5px;
+}
+
+/* FOOTER STYLES */
+.f63-footer-container {
+  margin-top: 80px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.f63-sig-column {
+  width: 380px;
+  text-align: center;
+}
+
+.f63-sig-label-top {
+  font-weight: bold;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.f63-fillable-sig-row {
+  width: 100%;
+}
+
+.f63-footer-solid-line {
+  border-bottom: 1.5px solid black;
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* Input Global Reset */
+.f63-header-area input,
+.f63-paragraph input,
+.f63-footer-solid-line input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  text-align: center;
+  font-family: 'Nyala', sans-serif;
+  font-size: 19px;
+  height: 100%;
+  padding: 0;
+}
+
+/* Form64 css code */
+.f64-title-wrapper { text-align: center; margin-bottom: 30px; }
+.f64-centered-underline { font-weight: bold; text-decoration: underline; font-size: 22px; }
+.f64-bold-label { font-weight: bold; font-size: 19px; margin-bottom: 15px; text-decoration: underline; }
+
+.f64-numbered-row { display: flex; align-items: flex-end; gap: 10px; margin-bottom: 10px; width: 350px; }
+.f64-witness-detail-row { display: flex; align-items: flex-end; gap: 10px; margin-left: 20px; margin-bottom: 10px; width: 400px; }
+
+.f64-full-blank-line { border-bottom: 1.5px solid black; height: 25px; }
+.f64-dotted-writing-line { border-bottom: 1px dotted #888; height: 32px; width: 100%; margin-bottom: 4px; }
+
+/* Witness Signature (Centered-ish) */
+.f64-witness-sig-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.f64-sig-line-short { width: 200px; border-bottom: 1.5px solid black; height: 25px; }
+
+/* Committee Group Signatures (Footer) */
+.f64-committee-sig-footer {
+  display: flex;
+  align-items: flex-end;
+  margin-top: 50px;
+  font-weight: bold;
+}
+
+.f64-sig-main-label {
+  white-space: nowrap;
+  padding-right: 15px;
+  font-size: 18px;
+}
+
+.f64-sig-line-group {
+  display: flex;
+  gap: 30px; /* Space between the three signature lines */
+}
+
+.f64-sig-line-segment {
+  border-bottom: 1.5px solid black;
+  height: 25px;
+}
+
+/* Input Global Reset */
+.f64-witness-sig-container input,
+.f64-committee-sig-footer input,
+.f64-testimony-lines input,
+.f64-witness-section input,
+.f64-committee-section input {
+  width: 100%;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  text-align: center;
+  font-family: 'Nyala', sans-serif;
+  font-size: 18px;
+  height: 100%;
+}
+
+/* Global Shared Layouts */
+.insa-table-row {
+  display: flex;
+  border-top: 0.5px solid black;
+  border-left: 0.5px solid black;  
+  border-right: 0.5px solid black; 
+  border-bottom: 0.5px solid black;
+  width: 100%;
+}
+
+.insa-section-container > div:last-child {
+  border-bottom: 1px solid black;
+}
+
+.insa-table-cell {
+  flex: 1;
+  border-right: 1px solid black;
+  padding: 10px;
+  min-height: 65px;
+  display: flex;
+  flex-direction: column;
+}
+
+.insa-table-cell:last-child { border-right: none; }
+
+.insa-cell-label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.insa-standard-row {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.insa-side-label {
+  border-right: 1px solid black;
+  padding: 15px 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+/* Generic Resets */
+input, textarea {
+  border: none !important;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  padding: 4px 5px;
+  background: transparent;
+  font-family: inherit;
+}
+
+/* Print Handling */
+@media print {
+  .insa-no-print, .insa-table-controls, .insa-add-button {
+    display: none !important;
+  }
+
+  .insa-annual-plan-table {
+    width: 100%;
+    transform: scale(0.95);
+    transform-origin: top left;
+  }
+}
+.ra-container { max-width: 1200px; font-family: sans-serif; }
+.ra-page-header { text-align: right; font-size: 11px; margin-bottom: 5px; }
+.ra-border-box {  padding: 40px;
+  align-items: center;
+  border: 1px solid black;
+  width: 1200px; }
+
+/* Styling Elements */
+.ra-bg-green { background-color: #d9e2d5; }
+.ra-bold { font-weight: bold; }
+.ra-top-border { border-top: 2px solid #000; }
+.ra-padded-area { padding: 12px; }
+.ra-step-banner { padding: 10px; font-weight: bold; border-bottom: 2px solid #000; font-size: 14px; }
+
+/* Tables */
+.ra-cat-table, .ra-control-table { width: 100%; border-collapse: collapse; }
+.ra-cat-table th, .ra-cat-table td, .ra-control-table th, .ra-control-table td { border: 1px solid #000; padding: 6px; }
+.ra-gap { width: 30px; border: none !important; }
+.ra-yn { width: 50px; padding: 0 !important; font-size: 9px; text-align: center; }
+.ra-yn div { border-bottom: 1px solid #000; height: 50%; display: flex; align-items: center; justify-content: center; }
+
+/* Identification List Layout (Page 3 & 4) */
+.ra-split-list { display: grid; grid-template-columns: 1fr 1fr; }
+.ra-list-item { display: flex; border: 1px solid #000; align-items: center; }
+.ra-list-item span { width: 30px; text-align: center; border-right: 1px solid #000; font-weight: bold; padding: 8px 0; }
+.ra-list-item input { flex: 1; border: none; padding: 8px; outline: none; }
+
+/* Form Fields */
+.ra-field-row { display: flex; padding: 10px; border-bottom: 2px solid #000; align-items: center; }
+.ra-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 2px solid #000; }
+.ra-cell { border-right: 2px solid #000; padding: 10px; }
+.ra-cell:last-child { border-right: none; }
+
+/* Step 4 Layout */
+.ra-flex-row { display: flex; min-height: 80px; }
+.ra-s4-label { width: 150px; padding: 15px; font-weight: bold; border-right: 2px solid #000; }
+.ra-s4-content { flex: 1; padding: 15px; font-size: 13px; }
+
+/* Textareas */
+.ra-textarea-lined {
+  width: 100%;
+  min-height: 350px;
+  border: none;
+  outline: none;
+  line-height: 32px;
+  margin-bottom: 20px;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    #ccc 31px,
+    #ccc 32px
+  );
+}
+.ra-large-text { width: 100%; min-height: 200px; border: none; outline: none; resize: none; }
+.ra-mid-text { width: 100%; min-height: 100px; border: none; outline: none; resize: none; }
+.ra-small-text { width: 100%; min-height: 60px; border: none; outline: none; resize: none; }
+input[type="text"] { width: 100%; border: none; outline: none; }
+
+.ra-nav {  margin-top: 15px; display: flex; justify-content: space-between; }
+.ra-nav button { padding: 8px 20px; cursor: pointer; font-weight: bold; }
+/* Table Layout */
+.ra-control-table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  table-layout: fixed; 
+
+}
+
+.ra-control-table th { 
+  border: 1px solid #000; 
+  padding: 8px; 
+  font-size: 12px; 
+  background-color: #fff;
+  text-align: center;
+}
+
+/* Sub-header (Yes/No) styling */
+.ra-sub-th {
+  height: 25px;
+  font-size: 11px !important;
+  background-color: #f9f9f9 !important;
+}
+
+/* Ensure data cells are a consistent height */
+.ra-cell-tall {
+  height: 50px;
+  border: 1px solid #000;
+  padding: 0;
+}
+
+.ra-check-cell {
+  text-align: center;
+  vertical-align: middle;
+  border: 1px solid #000;
+}
+
+/* Input and Checkbox styling */
+.ra-full-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.ra-check-cell input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Hierarchy and Header Elements */
+.ra-bg-gray { background-color: #ececec; }
+.ra-flex-row { display: flex; }
+.ra-s4-label { width: 150px; padding: 15px; font-weight: bold; border-right: 2px solid #000; font-size: 13px; }
+.ra-s4-content { flex: 1; padding: 15px; font-size: 12px; }
+.ra-hierarchy-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid #000; border-bottom: 2px solid #000; }
+.ra-hierarchy-col { padding: 10px; border-right: 1px solid #000; }
+.ra-hierarchy-col:last-child { border-right: none; }
+.ra-check-group { margin-bottom: 10px; display: flex; flex-direction: column; }
+.ra-check-item { font-size: 11px; margin-bottom: 2px; }
+/* Page 6 Decision Layout */
+.ra-decision-container {
+  display: flex;
+/* Provides the large white space seen in original document */
+}
+
+.ra-decision-label {
+  width: 15%;
+  padding: 15px 10px;
+  border-right: 2px solid #000;
+  display: flex;
+  align-items: flex-start;
+  font-size: 14px;
+}
+
+.ra-decision-options {
+  flex: 1;
+}
+
+.ra-decision-row {
+  display: flex;
+  min-height: 100px; /* Splits the section into two main areas */
+}
+
+.ra-decision-text {
+  flex: 1;
+  padding: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ra-decision-box {
+  width: 100px;
+  border-left: 2px solid #000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 20px;
+}
+
+.ra-large-check {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+/* Page 6 Layout */
+.ra-minimized-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.ra-minimized-table td {
+  border: 1px solid #000;
+  height: 25px; /* Minimal height rows */
+}
+
+.ra-decision-container {
+  display: flex;
+  border-top: 1px solid #000;
+  min-height: 450px; /* Forces large vertical space */
+}
+
+.ra-decision-label {
+  width: 100px;
+  padding: 10px;
+  border-right: 1px solid #000;
+  display: flex;
+  align-items: flex-start;
+  font-size: 14px;
+}
+
+.ra-decision-options {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ra-decision-row {
+  display: flex;
+  flex: 1; /* Splits the two choices equally */
+}
+
+.ra-decision-text {
+  flex: 1;
+  padding: 20px;
+  font-size: 13px;
+  align-self: flex-start;
+}
+
+.ra-decision-box {
+  width: 195px; /* Aligns with the Yes/No column width */
+  border-left: 1px solid #000;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.ra-large-check {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.ra-footer-note {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 15px;
+  color: #555;
+}
+/* Step 5 Table Styles */
+.ra-step5-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ra-step5-table th {
+  border: 1px solid #000;
+  padding: 8px;
+  background-color: #fff;
+  font-size: 12px;
+  text-align: left;
+}
+
+.ra-step5-table td {
+  border: 1px solid #000;
+  height: 40px;
+  padding: 0;
+}
+
+.ra-bg-gray {
+  background-color: #ececec;
+}
+.ra-container { font-family: Arial, sans-serif; max-width: 1200px; ;}
+.ra-page-header { text-align: center; font-size: 12px; margin-bottom: 10px; }
+.ra-border-box { border: 2px solid #000; }
+.ra-bg-green { background-color: #d9ead3; }
+.ra-bg-gray { background-color: #ececec; }
+.ra-bold { font-weight: bold; }
+.ra-padded-area { padding: 10px; }
+.ra-top-border { border-top: 1px solid #000; }
+.ra-field-row { display: flex; align-items: center; padding: 10px; border-bottom: 1px solid #000; }
+.ra-field-row input { flex: 1; margin-left: 10px; border: none; background: transparent; border-bottom: 1px solid #000; }
+.ra-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000; }
+.ra-cell { padding: 10px; border-right: 1px solid #000; display: flex; flex-direction: column; }
+.ra-cell:last-child { border-right: none; }
+.ra-textarea-lined { width: 100%; height: 100px; border: none; background: repeating-linear-gradient(transparent, transparent 24px, #000 25px); line-height: 25px; resize: none; }
+.ra-step-banner { padding: 8px; border-bottom: 1px solid #000; font-size: 13px; }
+
+/* Table Styles */
+.ra-cat-table, .ra-control-table, .ra-minimized-table, .ra-step5-table { width: 100%; border-collapse: collapse; }
+.ra-cat-table th, .ra-cat-table td, .ra-control-table th, .ra-control-table td, .ra-step5-table th, .ra-step5-table td { border: 1px solid #000; padding: 5px; }
+.ra-minimized-table td { border: 1px solid #000; height: 25px; }
+.ra-sub-th-gray { background-color: #fff; text-align: center; font-size: 11px; }
+
+/* Decision Box Page 6 */
+.ra-decision-container { display: flex; border-top: 1px solid #000; min-height: 150px; }
+.ra-decision-label { width: 100px; padding: 10px; border-right: 1px solid #000; display: flex; align-items: center; }
+.ra-decision-options { flex: 1; display: flex; flex-direction: column; }
+.ra-decision-row { display: flex; flex: 1; }
+.ra-decision-text { flex: 1; padding: 15px; font-size: 13px; }
+.ra-decision-box { width: 195px; border-left: 1px solid #000; display: flex; justify-content: center; align-items: center; }
+.ra-large-check { width: 25px; height: 25px; }
+
+/* Endorsement & Approval Page 7 */
+.ra-endorsement-section { padding: 15px; }
+.ra-sig-row { display: flex; gap: 20px; margin-bottom: 15px; }
+.ra-sig-row-complex { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.5fr; gap: 15px; margin-bottom: 15px; }
+.ra-sig-field { display: flex; align-items: center; font-size: 13px; }
+.ra-line-input { border: none; border-bottom: 1px solid #000; width: 100%; margin-left: 5px; }
+.ra-blue-text { color: #003366; }
+.ra-statement { margin: 15px 0; font-size: 13px; }
+
+.ra-footer-note { text-align: center; font-size: 10px; margin-top: 20px; }
+.ra-nav { margin-top: 20px; display: flex; justify-content: space-between; }
+.ra-submit { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 4px; }
+/* Rating Tables Style for Page 8 */
+.ra-rating-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ra-rating-table th, .ra-rating-table td {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.ra-rating-table th {
+  background-color: #f2f2f2;
+}
+
+.ra-center {
+  text-align: center;
+}
+
+.ra-top-border {
+  border-top: 2px solid #000;
+}
+.ra-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+   padding: 0 20px;
+}
+
+.ra-page-header {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.ra-border-box {
+  border: 2px solid #000;
+  padding: 0;
+}
+
+.ra-bg-green { background-color: #c6e0b4; }
+.ra-bg-gray { background-color: #d9d9d9; }
+.ra-bold { font-weight: bold; }
+.ra-center { text-align: center; }
+
+.ra-field-row {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #000;
+}
+
+.ra-field-row input {
+  flex: 1;
+  margin-left: 10px;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+}
+
+.ra-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr;
+  border-bottom: 1px solid #000;
+}
+
+.ra-cell {
+  padding: 10px;
+  border-right: 1px solid #000;
+}
+
+.ra-cell:last-child { border-right: none; }
+.ra-cell input { width: 100%; border: none; outline: none; }
+
+.ra-padded-area { padding: 15px; }
+.ra-textarea-lined {
+  width: 100%;
+  height: 100px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  resize: none;
+}
+
+.ra-step-banner {
+  padding: 8px 15px;
+  border-bottom: 1px solid #000;
+}
+
+/* Tables */
+.ra-cat-table, .ra-control-table, .ra-rating-table, .ra-matrix-table, .ra-step5-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ra-cat-table th, .ra-cat-table td {
+  border: 1px solid #000;
+  padding: 5px;
+}
+
+.ra-gap { width: 10px; background: white; border: none !important; }
+
+/* Matrix Heat Map Styles */
+.ra-matrix-table th, .ra-matrix-table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+  font-size: 11px;
+}
+
+.ra-bg-light-gray { background-color: #f2f2f2; }
+.ra-vertical-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+
+.ra-risk-high { background-color: #ff0000; font-weight: bold; }
+.ra-risk-medium { background-color: #ffff00; font-weight: bold; }
+.ra-risk-low { background-color: #92d050; font-weight: bold; }
+.ra-risk-negligible { background-color: #ffffff; }
+
+.ra-matrix-title { padding: 10px; text-decoration: underline; }
+
+/* Navigation */
+.ra-nav {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.ra-submit { background-color: #2e75b6; }
+.ra-container { max-width: 1200px; margin: 20px auto; font-family: Arial, sans-serif; }
+.ra-page-header { text-align: right; font-size: 14px; margin-bottom: 5px; }
+.ra-border-box { border: 2px solid #000; padding: 0; }
+.ra-bg-green { background-color: #d9d9d9; }
+.ra-bg-gray { background-color: #d9d9d9; }
+.ra-bold { font-weight: bold; }
+.ra-center { text-align: center; }
+
+.ra-field-row { display: flex; align-items: center; padding: 10px; border-bottom: 1px solid #000; }
+.ra-field-row input { flex: 1; margin-left: 10px; border: none; background: transparent; outline: none; }
+
+.ra-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; border-bottom: 1px solid #000; }
+.ra-cell { padding: 10px; border-right: 1px solid #000; }
+.ra-cell:last-child { border-right: none; }
+.ra-cell input { width: 100%; border: none; outline: none; }
+
+.ra-padded-area { padding: 15px; }
+.ra-textarea-lined { width: 100%; height: 80px; margin-top: 10px; border: 1px solid #000; }
+
+.ra-cat-table, .ra-control-table, .ra-rating-table, .ra-matrix-table, .ra-priority-table { 
+  width: 100%; border-collapse: collapse; 
+}
+.ra-cat-table th, .ra-cat-table td { border: 1px solid #000; padding: 5px; }
+.ra-gap { width: 10px; border: none !important; }
+
+/* Matrix Heatmap */
+.ra-matrix-table th, .ra-matrix-table td { border: 1px solid #000; padding: 8px; text-align: center; font-size: 11px; }
+.ra-risk-high { background-color: #ff0000; }
+.ra-risk-medium { background-color: #ffff00; }
+.ra-risk-low { background-color: #92d050; }
+.ra-vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+
+/* Priority Table Page 10 */
+.ra-priority-table td { border: 1px solid #000; padding: 12px; font-size: 13px; }
+.ra-bg-light-green { background-color: #e2efda; }
+
+.ra-nav { margin-top: 20px; display: flex; justify-content: space-between; }
+button { padding: 8px 16px; cursor: pointer; background: #333; color: #fff; border: none; }
+.ra-submit { background-color: #2e75b6; }
+/* Form 57: Process Registration Form Styles */
+.insa-f57-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  background: white;
+  padding: 40px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.insa-f57-step {
+  min-height: 600px;
+  padding: 20px 0;
+}
+
+.insa-f57-section-title {
+
+  padding: 8px 15px;
+  font-weight: bold;
+  margin: 20px 0 15px 0;
+  text-transform: uppercase;
+ 
+}
+
+.insa-f57-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.insa-f57-label {
+  font-weight: bold;
+  margin-right: 10px;
+  white-space: nowrap;
+  min-width: 150px;
+  font-size: 13pt;
+}
+
+
+.insa-f57-dotted-input {
+  border: none;
+  border-bottom: 1px dotted black;
+  outline: none;
+  padding: 2px 5px;
+  background-color: transparent;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  flex: 1;
+}
+
+.insa-f57-dotted-input:focus {
+  border-bottom: 1px dotted black;
+}
+
+.insa-f57-textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 10px;
+  outline: none;
+  background-image: repeating-linear-gradient(white, white 31px, #eee 31px, #eee 32px);
+  line-height: 32px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  resize: vertical;
+}
+
+.insa-f57-textarea::placeholder {
+  color: #999;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+/* File Upload Styling */
+.insa-f57-file-upload-container {
+  border: 1px dashed #000;
+  padding: 15px;
+  background-color: #f9f9f9;
+  margin: 15px 0;
+}
+
+.insa-f57-upload-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden-file-input {
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.insa-f57-upload-label {
+  cursor: pointer;
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  font-weight: bold;
+  transition: background 0.3s;
+  width: 100%;
+  text-align: center;
+}
+
+.insa-f57-upload-label:hover {
+  background: #e9ecef;
+}
+
+.insa-f57-upload-note {
+  font-size: 10px;
+  font-style: italic;
+  color: #666;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+/* Seal Container */
+.insa-f57-seal-container {
+  margin-top: 30px;
+  text-align: center;
+  font-style: italic;
+  font-size: 12px;
+  color: #666;
+}
+
+.insa-f57-seal-text {
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  display: inline-block;
+}
+
+/* Navigation */
+.insa-f57-navigation-bar {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.insa-f57-nav-btn {
+  padding: 10px 20px;
+  background: #444;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 12pt;
+}
+
+.insa-f57-nav-btn:hover {
+  background: #000;
+}
+
+.insa-f57-prev {
+  background: #666;
+}
+
+.insa-f57-next {
+  background: #0066cc;
+}
+
+.insa-f57-next:hover {
+  background: #0055aa;
+}
+
+.insa-f57-submit {
+  background: #28a745;
+}
+
+.insa-f57-submit:hover {
+  background: #218838;
+}
+
+.insa-f57-page-info {
+  font-size: 12pt;
+  color: #666;
+  font-weight: bold;
+}
+
+/* Utility Classes */
+.flex-grow {
+  flex: 1;
+}
+
+.w-48 {
+  width: 48%;
+}
+
+.w-64 {
+  width: 64%;
+}
+
+.mr-4 {
+  margin-right: 1rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+@media print {
+  .insa-f57-navigation-bar,
+  .insa-f57-file-upload-container,
+  .hidden-file-input,
+  .insa-f57-upload-label {
+    display: none;
+  }
+  
+  .insa-f57-container {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+/* Form 58: Communication Report Form Styles */
+.insa-f58-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 30px 50px;
+  border: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.insa-f58-step {
+  min-height: 550px;
+  padding: 20px 0;
+}
+
+.insa-f58-section-title {
+  background-color: #f2f2f2;
+  padding: 6px 12px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 15px;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  text-transform: uppercase;
+}
+
+.insa-f58-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.insa-f58-label {
+  font-weight: bold;
+  font-size: 13px;
+  margin-right: 10px;
+  white-space: nowrap;
+  min-width: 180px;
+}
+
+/* DOTTED line input (matches Form 11 and Form57 style) */
+.insa-f58-dotted-input {
+  border: none;
+  border-bottom: 1px dotted #000;  /* CHANGED: solid -> dotted */
+  outline: none;
+  background-color: transparent;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  flex: 1;
+  padding: 2px 5px;
+}
+
+.insa-f58-dotted-input:focus {
+  border-bottom: 1px solid #000; /* Keep solid on focus */
+}
+
+.insa-f58-input {
+  flex: 1;
+  border: none;  /* CHANGED: Remove top/left/right borders */
+  border-bottom: 1px dotted #000;  /* CHANGED: solid -> dotted */
+  outline: none;
+  padding: 2px 5px;
+  font-size: 13pt;
+  background-color: transparent;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.insa-f58-textarea {
+  border: none;  /* CHANGED: Remove solid border */
+  border-bottom: 1px dotted #000;  /* ADDED: Dotted line at bottom */
+  outline: none;
+  resize: none;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  padding: 2px 5px;
+  width: 100%;
+  background-color: transparent;
+}
+
+/* For larger textareas that need ruled lines */
+.insa-f58-textarea.ruled-lines {
+  border: 1px solid #ddd;
+  background-image: repeating-linear-gradient(white, white 31px, #eee 31px, #eee 32px);
+  line-height: 32px;
+  padding: 10px;
+  min-height: 96px;
+}
+
+.insa-f58-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+/* Table styling for Section 4 */
+.insa-f58-content-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.insa-f58-content-table th,
+.insa-f58-content-table td {
+  border: 1px solid #000;
+  vertical-align: top;
+}
+
+.insa-f58-content-table th {
+  background: #fafafa;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.insa-f58-inner-text {
+  width: 100%;
+  min-height: 150px;
+  border: none;
+  border-bottom: 1px dotted #000;  /* ADDED: Dotted line at bottom */
+  padding: 10px;
+  outline: none;
+  display: block;
+  resize: vertical;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 13pt;
+  background-color: transparent;
+}
+
+.insa-f58-inner-text:focus {
+  border-bottom: 1px solid #000; /* Solid on focus */
+}
+
+/* Radio button styling */
+.insa-f58-radio-label {
+  margin: 0 15px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.insa-f58-radio-label input {
+  margin-right: 5px;
+}
+
+/* Navigation */
+.insa-f58-pagination-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.insa-f58-nav-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.insa-f58-nav-button {
+  padding: 8px 24px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 12pt;
+}
+
+.insa-f58-nav-button:hover {
+  background: #000;
+}
+
+.insa-f58-next {
+  background: #0056b3;
+  float: right;
+}
+
+.insa-f58-next:hover {
+  background: #004494;
+}
+
+.insa-f58-prev {
+  background: #666;
+}
+
+.insa-f58-submit {
+  background: #28a745;
+}
+
+.insa-f58-submit:hover {
+  background: #218838;
+}
+
+/* Legal Footer */
+.insa-f58-legal-footer {
+  text-align: center;
+  font-size: 10px;
+  margin-top: 30px;
+  color: #444;
+  font-weight: bold;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+/* Utility Classes */
+.flex-grow {
+  flex: 1;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.h-12 {
+  height: 48px;
+}
+
+.insa-f58-h-24 {
+  height: 96px;
+}
+
+.insa-f58-mt-2 {
+  margin-top: 8px;
+}
+
+.insa-f58-mt-6 {
+  margin-top: 24px;
+}
+
+.insa-f58-mt-8 {
+  margin-top: 32px;
+}
+
+.insa-f58-mb-2 {
+  margin-bottom: 8px;
+}
+
+/* Form 58: File Upload Styles */
+.insa-f58-file-upload-container {
+  border: 1px dashed #000;
+  padding: 15px;
+  background-color: #f9f9f9;
+  margin: 15px 0;
+  border-radius: 4px;
+}
+
+.insa-f58-upload-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.insa-f58-hidden-input {
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.insa-f58-upload-label {
+  cursor: pointer;
+  padding: 15px 20px;
+  background: white;
+  border: 2px solid #0066cc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s;
+  width: 100%;
+  text-align: center;
+  border-radius: 6px;
+  color: #0066cc;
+}
+
+.insa-f58-upload-label:hover {
+  background: #f0f8ff;
+  border-color: #0055aa;
+}
+
+.insa-f58-upload-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.insa-f58-upload-text {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.insa-f58-upload-hint {
+  font-size: 11px;
+  color: #666;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.insa-f58-upload-note {
+  font-size: 11px;
+  font-style: italic;
+  color: #666;
+  margin-top: 5px;
+  text-align: center;
+}
+
+/* Attachments List */
+.insa-f58-attachments-list {
+  margin: 15px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.insa-f58-attachment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+  background-color: #f8f9fa;
+  margin-bottom: 5px;
+  border-radius: 3px;
+}
+
+.insa-f58-attachment-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.insa-f58-attachment-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.insa-f58-attachment-name {
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 2px;
+}
+
+.insa-f58-attachment-size {
+  font-size: 11px;
+  color: #666;
+  font-style: italic;
+}
+
+.insa-f58-remove-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.insa-f58-remove-btn:hover {
+  background: #c82333;
+}
+
+/* Radio button improvements */
+.insa-f58-radio-label {
+  margin: 0 15px;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+}
+
+.insa-f58-radio-label input {
+  margin-right: 5px;
+  transform: scale(1.2);
+}
+
+@media print {
+  .insa-f58-pagination-footer,
+  .insa-f58-legal-footer {
+    display: none;
+  }
+  
+  .insa-f58-container {
+    border: none;
+    padding: 0;
+  }
+  
+  .insa-f58-dotted-input,
+  .insa-f58-input,
+  .insa-f58-textarea,
+  .insa-f58-inner-text {
+    border-bottom: 1px dotted #000 !important;
+  }
+  
+  .insa-f58-file-upload-container,
+  .insa-f58-hidden-input,
+  .insa-f58-upload-label,
+  .insa-f58-attachments-list,
+  .insa-f58-remove-btn {
+    display: none;
+  }
+  
+  /* Show uploaded files as a list in print */
+  .insa-f58-attachment-item {
+    display: block;
+    border: none;
+    padding: 0;
+    margin-bottom: 8px;
+  }
+}
+/* === Form 11 - Disciplinary Case Submission Styles === */
+.form11-discipline-container {
+  position: relative;
+  width: 100%;
+}
+
+.a4-sheet {
+  width: 1200px;
+  min-height: 150mm;
+  padding: 15mm 20mm;
+  margin: 20px auto;
+  background: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.watermark {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  font-size: 130px;
+  font-weight: 900;
+  color: rgba(0,0,0,0.03);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.insa-header-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1.5px solid black;
+  margin-bottom: 25px;
+  z-index: 1;
+}
+
+.insa-header-table td {
+  border: 1.5px solid black;
+  padding: 4px;
+  vertical-align: top;
+}
+
+.header-logo {
+  width: 15%;
+  text-align: center;
+}
+
+.header-center {
+  width: 65%;
+  text-align: center;
+}
+
+.header-doc-no {
+  width: 20%;
+  font-size: 10px;
+}
+
+.header-meta-split {
+  display: flex;
+  padding: 0 !important;
+}
+
+.meta-cell {
+  flex: 1;
+  padding: 4px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.br {
+  border-right: 1.5px solid black;
+}
+
+.am-main {
+  font-size: 18px;
+  margin: 0;
+}
+
+.en-main {
+  font-size: 12px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.label-tiny {
+  font-size: 8px;
+  color: #444;
+}
+
+.dot-in {
+  border: none;
+  border-bottom: 1px dotted black;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  padding: 2px;
+}
+
+.dot-textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px dotted black;
+  outline: none;
+  background-image: linear-gradient(to bottom, transparent 96%, black 96%);
+  background-size: 100% 1.7em;
+  line-height: 1.7em;
+  resize: none;
+  font-size: 14px;
+}
+
+.body-content {
+  z-index: 1;
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.row-right {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.flex {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+
+.ml-240 {
+  margin-left: 240px;
+}
+
+.ml-40 {
+  margin-left: 40px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-40 {
+  margin-top: 40px;
+}
+
+.w-40 { width: 40px; }
+.w-60 { width: 60px; }
+.w-80 { width: 80px; }
+.w-100 { width: 100px; }
+.w-120 { width: 120px; }
+.w-160 { width: 160px; }
+.w-200 { width: 200px; }
+
+.flex-1 {
+  flex: 1;
+}
+
+.nav-toolbar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-toolbar button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  font-weight: bold;
+}
+
+.nav-toolbar button.active {
+  background: #2196F3;
+  color: white;
+}
+
+.print-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.page-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+.page-nav-btn {
+  padding: 10px 20px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.page-nav-btn.prev {
+  background: #607D8B;
+}
+
+.page-nav-btn.next {
+  background: #4CAF50;
+}
+
+.page-indicator {
+  font-weight: bold;
+  color: #666;
+}
+
+.insa-footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 10px;
+}
+
+.footer-line {
+  border-top: 1.5px solid black;
+  margin-bottom: 5px;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .a4-sheet {
+    box-shadow: none;
+    margin: 0;
+    padding: 15mm 20mm;
+  }
+  .page-nav {
+    display: none;
+  }
+}

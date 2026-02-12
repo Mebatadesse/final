@@ -1,0 +1,454 @@
+/* --- INSA DOCUMENT HEADER STYLES --- */
+/* All classes prefixed with 'insa-' for specificity */
+
+/* Document Container (External Wrapper) */
+.insa-document-container {
+  padding: 20px;
+  background-color: white !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Main Header Component */
+.insa-document-header {
+  display: flex;
+  width: 1000px;
+  max-width: 100%;
+  border: 4px solid black;
+  font-family: Arial, sans-serif;
+  background: white !important;
+  box-sizing: border-box;
+}
+
+/* Logo Section */
+.insa-logo-container {
+  width: 15%;
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 0 5px;
+  border-right: 3px solid black;
+  box-sizing: border-box;
+  min-height: 150px;
+  background: white !important;
+}
+
+.insa-main-logo {
+  width: 95%;
+  height: auto;
+  max-width: 200px;
+  max-height: 200px;
+  margin: 0;
+}
+
+/* Info Grid Section */
+.insa-info-grid {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  background: white !important;
+}
+
+.insa-grid-row {
+  display: flex;
+  background: white !important;
+}
+
+.insa-row-company-doc {
+  border-bottom: 3px solid black;
+  flex-grow: 5;
+}
+
+.insa-row-title-info {
+  flex-grow: 3;
+}
+
+/* Cell Styles */
+.insa-cell {
+  padding: 10px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: white !important;
+}
+
+.insa-label {
+  font-size: 10px;
+  font-weight: normal;
+}
+
+.insa-value {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* Company Details Cell */
+.insa-company-details {
+  width: 75%;
+  border-right: 3px solid black;
+  align-items: flex-start;
+  padding-top: 5px;
+}
+
+.insa-company-name-amharic {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 5px 0 0 0;
+  align-self: center;
+  text-align: center;
+  word-break: break-word;
+}
+
+.insa-company-name-english {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 5px 0 0 0;
+  line-height: 1.1;
+  text-align: center;
+  word-break: break-word;
+}
+
+/* Document Number Cell */
+.insa-document-number {
+  width: 25%;
+  align-items: flex-start;
+  padding-left: 5px;
+  padding-top: 5px;
+}
+
+.insa-document-number .insa-value {
+  align-self: center;
+  font-size: 20px;
+  margin-top: 0;
+  word-break: break-word;
+}
+
+.insa-document-number .insa-label {
+  align-self: flex-start;
+}
+
+/* Document Title Cell */
+.insa-document-title {
+  width: 75%;
+  border-right: 3px solid black;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 5px;
+  text-align: center;
+}
+
+.insa-document-title .insa-label {
+  font-size: 12px;
+  margin-top: 0;
+  margin-bottom: 2px;
+}
+
+.insa-document-title .insa-value {
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 1;
+  margin-top: 0;
+  align-self: center;
+  word-break: break-word;
+  text-align: center;
+}
+
+/* Issue & Page Wrapper */
+.insa-issue-page-wrapper {
+  width: 25%;
+  flex-direction: row;
+  padding: 0;
+}
+
+/* Issue and Page Sections */
+.insa-issue-details,
+.insa-page-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 5px 5px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.insa-issue-details {
+  width: 50%;
+  border-right: 3px solid black;
+}
+
+.insa-issue-details .insa-value {
+  font-size: 25px;
+  font-weight: bold;
+  align-self: center;
+  word-break: break-word;
+}
+
+.insa-page-details {
+  width: 100%;
+}
+
+.insa-page-details .insa-value {
+  font-size: 20px;
+  font-weight: bold;
+  white-space: nowrap;
+  align-self: center;
+  word-break: break-word;
+}
+
+/* --- RESPONSIVE STYLES --- */
+
+/* Large Desktop (1200px and above) */
+@media screen and (min-width: 1200px) {
+  .insa-document-header {
+      width: 1100px;
+  }
+}
+
+/* Desktop (992px to 1199px) */
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+  .insa-document-header {
+      width: 950px;
+  }
+  
+  .insa-company-name-amharic {
+      font-size: 24px;
+  }
+  
+  .insa-company-name-english {
+      font-size: 26px;
+  }
+  
+  .insa-document-title .insa-value {
+      font-size: 26px;
+  }
+}
+
+/* Tablet Landscape (768px to 991px) */
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .insa-document-header {
+      width: 100%;
+      flex-direction: column;
+  }
+  
+  .insa-logo-container {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+      min-height: 100px;
+      flex-direction: row;
+      padding: 10px;
+  }
+  
+  .insa-main-logo {
+      width: auto;
+      max-height: 80px;
+  }
+  
+  .insa-info-grid {
+      width: 100%;
+  }
+  
+  .insa-company-name-amharic {
+      font-size: 22px;
+  }
+  
+  .insa-company-name-english {
+      font-size: 24px;
+  }
+  
+  .insa-document-title .insa-value {
+      font-size: 24px;
+  }
+  
+  .insa-issue-details .insa-value {
+      font-size: 22px;
+  }
+  
+  .insa-page-details .insa-value {
+      font-size: 18px;
+  }
+}
+
+/* Tablet Portrait & Mobile (576px to 767px) */
+@media screen and (max-width: 767px) and (min-width: 576px) {
+  .insa-document-header {
+      width: 100%;
+      flex-direction: column;
+  }
+  
+  .insa-logo-container {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+      min-height: 80px;
+      padding: 5px;
+  }
+  
+  .insa-main-logo {
+      max-height: 60px;
+  }
+  
+  .insa-info-grid {
+      width: 100%;
+  }
+  
+  .insa-grid-row {
+      flex-direction: column;
+  }
+  
+  .insa-company-details,
+  .insa-document-number,
+  .insa-document-title,
+  .insa-issue-page-wrapper {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+  }
+  
+  .insa-issue-page-wrapper {
+      border-bottom: none;
+  }
+  
+  .insa-company-name-amharic {
+      font-size: 20px;
+  }
+  
+  .insa-company-name-english {
+      font-size: 22px;
+  }
+  
+  .insa-document-title .insa-value {
+      font-size: 22px;
+  }
+  
+  .insa-issue-details {
+      width: 50%;
+  }
+  
+  .insa-issue-details .insa-value {
+      font-size: 20px;
+  }
+  
+  .insa-page-details .insa-value {
+      font-size: 16px;
+  }
+}
+
+/* Mobile (575px and below) */
+@media screen and (max-width: 575px) {
+  .insa-document-container {
+      padding: 10px;
+  }
+  
+  .insa-document-header {
+      width: 100%;
+      flex-direction: column;
+      border-width: 3px;
+  }
+  
+  .insa-logo-container {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+      min-height: 60px;
+      padding: 5px;
+  }
+  
+  .insa-main-logo {
+      max-height: 50px;
+  }
+  
+  .insa-info-grid {
+      width: 100%;
+  }
+  
+  .insa-grid-row {
+      flex-direction: column;
+  }
+  
+  .insa-company-details,
+  .insa-document-number,
+  .insa-document-title,
+  .insa-issue-page-wrapper {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+      padding: 8px;
+  }
+  
+  .insa-issue-page-wrapper {
+      border-bottom: none;
+      flex-direction: column;
+  }
+  
+  .insa-company-name-amharic {
+      font-size: 18px;
+  }
+  
+  .insa-company-name-english {
+      font-size: 20px;
+  }
+  
+  .insa-document-number .insa-value {
+      font-size: 18px;
+  }
+  
+  .insa-document-title .insa-value {
+      font-size: 20px;
+  }
+  
+  .insa-issue-details {
+      width: 100%;
+      border-right: none;
+      border-bottom: 3px solid black;
+  }
+  
+  .insa-page-details {
+      width: 100%;
+  }
+  
+  .insa-issue-details .insa-value {
+      font-size: 18px;
+  }
+  
+  .insa-page-details .insa-value {
+      font-size: 16px;
+      white-space: normal;
+  }
+  
+  .insa-label {
+      font-size: 9px;
+  }
+  
+  .insa-value {
+      font-size: 14px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .insa-document-container {
+      padding: 0;
+      background: white;
+  }
+  
+  .insa-document-header {
+      border: 2px solid black;
+      width: 100%;
+  }
+  
+  .insa-logo-container,
+  .insa-info-grid,
+  .insa-grid-row,
+  .insa-cell {
+      background: white !important;
+  }
+}
